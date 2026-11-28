@@ -323,5 +323,42 @@
   ],
   "end": "Tonight is\n*yours.*",
   "theme": "dusk"
+ },
+ "owner_saturday": {
+  "kind": "bars",
+  "title": "A practice owner's\n*Saturday.*",
+  "segs": [
+   [
+    "Family",
+    0.3,
+    0.42
+   ],
+   [
+    "Errands",
+    0.18,
+    0.24
+   ],
+   [
+    "A long walk",
+    0.2,
+    0.34
+   ],
+   [
+    "Catching up on EOBs",
+    0.32,
+    0
+   ]
+  ],
+  "end": "Saturday, *all of it.*",
+  "theme": "wash"
+ },
+ "after_close": {
+  "kind": "clock",
+  "top": "The hour after close\nthat goes to the EOB stack.",
+  "end": "Lock up *on time.*",
+  "frm": 1095,
+  "to": 1020,
+  "theme": "ink",
+  "sub": "Kato handles payment posting."
  }
 }

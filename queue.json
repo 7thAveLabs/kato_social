@@ -261,9 +261,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-27_did_it_post_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-27_did_it_post_fallback.jpg",
   "caption": "\"Did that payer payment ever hit the bank?\" should not need an afternoon to answer.\n\nKato verifies the deposit, posts the payments and flags the one that does not match.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-27T19:55:00-05:00",
   "post_time": "18:55"
  },
  {
@@ -275,9 +275,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-05_better_things_golf.jpg"
   ],
   "caption": "Saturday morning belongs somewhere other than the back office.\n\nWe take care of the billing.\n.\n.\n.\n.\n.\n#dentist #golf #practiceowner",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-28T08:16:00-05:00",
   "post_time": "07:16",
   "slot": 1,
   "networks": [
@@ -301,9 +301,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-28_take_it_back_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-28_take_it_back_fallback.jpg",
   "caption": "Payment posting has a way of taking the evening.\n\nTake it back. Kato handles payment posting and reconciliation for dental practices.\n.\n.\n.\n.\n.\n#practiceowner #dentist #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-28T12:38:00-05:00",
   "post_time": "11:38"
  },
  {
@@ -717,6 +717,46 @@
    "facebook",
    "linkedin"
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-05_owner_saturday",
+  "pillar": "Reel: bars",
+  "type": "video",
+  "animation": "owner_saturday",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-05_owner_saturday.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-05_owner_saturday_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-05_owner_saturday_fallback.jpg",
+  "caption": "A practice owner's Saturday should not include catching up on EOBs.\n\nKato handles payment posting and reconciliation for dental practices, so the weekend stays whole.\n.\n.\n.\n.\n.\n#practiceowner #dentist #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:06"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-05_after_close",
+  "pillar": "Reel: clock",
+  "type": "video",
+  "animation": "after_close",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-05_after_close.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-05_after_close_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-05_after_close_fallback.jpg",
+  "caption": "The hour after close usually goes to the EOB stack.\n\nKato handles payment posting and reconciliation, so the dental practice locks up on time.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "18:48"
  },
  {
   "date": "2026-12-06",
