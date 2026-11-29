@@ -321,9 +321,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-28_era_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-28_era_fallback.jpg",
   "caption": "ERA, defined: electronic remittance advice. The payer's note saying what it paid and why. It is not the money.\n\nThe deposit is the money, and Kato checks one against the other.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #paymentposting",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-28T20:24:00-05:00",
   "post_time": "19:24"
  },
  {
@@ -339,9 +339,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-22_three_records_5.jpg"
   ],
   "caption": "Every payer payment leaves three records: the remittance, the bank deposit, and the PMS ledger.\n\nReconciled means all three agree. Kato does the checking.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalbilling #reconciliation #dentalofficemanager",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-29T08:38:00-05:00",
   "post_time": "07:38",
   "slot": 1,
   "networks": [
@@ -777,6 +777,46 @@
    "facebook",
    "linkedin"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-06_monday_list",
+  "pillar": "Reel: to-do list",
+  "type": "video",
+  "animation": "monday_list",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-06_monday_list.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-06_monday_list_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-06_monday_list_fallback.jpg",
+  "caption": "Monday morning usually starts with the weekend's EOBs and Friday's deposits.\n\nKato handles payment posting and reconciliation for your dental practice, so Monday starts caught up.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:08"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-06_friday_deposits",
+  "pillar": "Reel: phone thread",
+  "type": "video",
+  "animation": "friday_deposits",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-06_friday_deposits.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-06_friday_deposits_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-06_friday_deposits_fallback.jpg",
+  "caption": "Did Friday's payer deposits come in? On a Sunday night, that question usually waits until morning.\n\nText Kato and it tells you what was verified, what posted and what is flagged.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #dentalbilling #paymentposting",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "19:08"
  },
  {
   "date": "2026-12-07",

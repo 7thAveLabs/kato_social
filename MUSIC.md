@@ -24,6 +24,8 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-04_eobs_posted | Toner | Ever So Blue |
 | 2026-12-05_owner_saturday | Doing Fine | Eric Feinberg |
 | 2026-12-05_after_close | Meet Me When the Snow Falls | Wendy Marcini |
+| 2026-12-06_monday_list | In Bloom (Instrumental Version) | Victor Lundberg |
+| 2026-12-06_friday_deposits | Cotton | Christophe Gorman |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 

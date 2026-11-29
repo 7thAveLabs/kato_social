@@ -360,5 +360,50 @@
   "to": 1020,
   "theme": "ink",
   "sub": "Kato handles payment posting."
+ },
+ "monday_list": {
+  "kind": "todo",
+  "title": "Monday, 8:00 am",
+  "items": [
+   "Sort the weekend's EOBs",
+   "Check Friday's deposits",
+   "Post what came in",
+   "Track down what didn't"
+  ],
+  "end": "Start Monday\n*caught up.*",
+  "sub": "Kato handles payment posting and reconciliation.",
+  "theme": "bone"
+ },
+ "friday_deposits": {
+  "kind": "phone",
+  "contact": "Kato",
+  "avatar": "k.",
+  "msgs": [
+   [
+    "u",
+    "Did Friday's payer deposits come in?"
+   ],
+   [
+    "k",
+    "Yes. Three deposits, each verified against its remittance."
+   ],
+   [
+    "u",
+    "And the payments?"
+   ],
+   [
+    "k",
+    "All posted. One deposit came in $100.00 short, so I flagged it for you."
+   ],
+   [
+    "u",
+    "Good to know."
+   ]
+  ],
+  "end": "Sunday night,\n*answered.*",
+  "sub": "Kato handles payment posting and reconciliation.",
+  "clock_time": "8:47",
+  "stamp": "Today 8:47 PM",
+  "theme": "ink"
  }
 }
