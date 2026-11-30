@@ -839,6 +839,46 @@
   ]
  },
  {
+  "date": "2026-12-07",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-07_eft",
+  "pillar": "Reel: definition",
+  "type": "video",
+  "animation": "eft",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-07_eft.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-07_eft_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-07_eft_fallback.jpg",
+  "caption": "EFT, defined: the payer's payment, sent straight to your practice's bank account. It arrives apart from the remittance that explains it.\n\nKato matches each deposit to its remittance and handles the payment posting.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:37"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-07_which_payer",
+  "pillar": "Reel: question",
+  "type": "video",
+  "animation": "which_payer",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-07_which_payer.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-07_which_payer_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-07_which_payer_fallback.jpg",
+  "caption": "Which payer is this deposit from? The bank line shows an amount and not much else, and someone has to trace it back to an EOB or ERA.\n\nKato matches each deposit to its remittance, so nobody at your dental practice has to.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalbilling #practiceowner",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "18:47"
+ },
+ {
   "date": "2026-12-08",
   "id": "2026-11-25_know_what_arrived",
   "pillar": "Product outcome teaser",

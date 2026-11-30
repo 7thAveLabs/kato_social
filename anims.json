@@ -405,5 +405,27 @@
   "clock_time": "8:47",
   "stamp": "Today 8:47 PM",
   "theme": "ink"
+ },
+ "eft": {
+  "kind": "define",
+  "term": "EFT",
+  "pos": "noun, dental billing",
+  "lines": [
+   "Electronic funds transfer.",
+   "The payer's payment, sent straight to your bank.",
+   "It arrives apart from the remittance that *explains* it."
+  ],
+  "end": "Kato matches each deposit to its remittance.",
+  "theme": "dusk"
+ },
+ "which_payer": {
+  "kind": "typed",
+  "q": "Which payer is this deposit from?",
+  "a": [
+   "The bank line shows an amount and not much else.",
+   "Someone has to trace it back to a remittance."
+  ],
+  "end": "Kato *matches it* for you.",
+  "theme": "page"
  }
 }
