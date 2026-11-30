@@ -365,9 +365,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-29_three_checks_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-29_three_checks_fallback.jpg",
   "caption": "What the payer said and what the bank got are two different records.\n\nKato matches them, posts what agrees and flags what does not. Nothing is reconciled on a guess.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#dentalbilling #reconciliation #dentalofficemanager",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-29T12:43:00-05:00",
   "post_time": "11:43"
  },
  {
@@ -385,9 +385,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-29_why_no_match_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-29_why_no_match_fallback.jpg",
   "caption": "Why doesn't the deposit match the EOB? Bulk payments, adjustments, or a payment that never arrived.\n\nSomeone has to find out which. Kato does the finding.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #dentalpractice",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-29T19:49:00-05:00",
   "post_time": "18:49"
  },
  {
@@ -400,9 +400,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-29_records_reconciled_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-29_records_reconciled_fallback.jpg",
   "caption": "Remittance received. Deposit verified. Payments posted.\n\nThree records that agree, without anyone on your team chasing them.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #practiceowner",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-30T08:53:00-05:00",
   "post_time": "07:53",
   "slot": 1,
   "networks": [
