@@ -254,7 +254,7 @@
    "facebook"
   ],
   "id": "2026-11-27_did_it_post",
-  "pillar": "Reel: message thread",
+  "pillar": "Reel: thread",
   "type": "video",
   "animation": "did_it_post",
   "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-27_did_it_post.mp4",
@@ -426,9 +426,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-11-30_office_afternoon_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-30_office_afternoon_fallback.jpg",
   "caption": "An office manager's afternoon has patients, phones, tomorrow's schedule and payment posting in it.\n\nKato takes the payment posting and reconciliation, so the rest gets the room.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-30T12:23:00-05:00",
   "post_time": "11:23"
  },
  {
@@ -449,9 +449,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-30_eob_or_era_5.jpg"
   ],
   "caption": "EOB or ERA? Same payment, two formats, and neither one is the money.\n\nKato checks the remittance against the bank deposit before anything is called reconciled.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #paymentposting",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-11-30T20:21:00-05:00",
   "post_time": "19:21"
  },
  {
@@ -463,9 +463,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-04_trained_for.jpg"
   ],
   "caption": "The chair is the job. Matching EOBs to bank deposits is not.\n\nKato handles payment posting and reconciliation so your time stays with patients.\n.\n.\n.\n.\n.\n#dentist #dentalpractice #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-01T08:27:00-05:00",
   "post_time": "07:27",
   "slot": 1,
   "networks": [
@@ -897,5 +897,45 @@
    "facebook",
    "linkedin"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-08_all_match",
+  "pillar": "Reel: match",
+  "type": "video",
+  "animation": "all_match",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-08_all_match.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-08_all_match_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-08_all_match_fallback.jpg",
+  "caption": "Everything matched today. Someone still had to check every payer deposit against its remittance to know that.\n\nKato does the checking and the payment posting for your dental practice.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:17"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-08_stay_late",
+  "pillar": "Reel: thread",
+  "type": "video",
+  "animation": "stay_late",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-08_stay_late.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-08_stay_late_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-08_stay_late_fallback.jpg",
+  "caption": "\"Can you stay late? The EOB stack is back.\" is a text nobody at a dental practice wants to send.\n\nKato handles payment posting and reconciliation, so the stack is not waiting at five.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #practiceowner",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "17:54"
  }
 ]

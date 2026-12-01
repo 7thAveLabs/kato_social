@@ -28,6 +28,8 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-06_friday_deposits | Cotton | Christophe Gorman |
 | 2026-12-07_eft | Longing | William Claeson |
 | 2026-12-07_which_payer | A Better Way (For a Rainy Day) | Martin Klem |
+| 2026-12-08_all_match | Reimagine | Megan Wofford |
+| 2026-12-08_stay_late | El Invernadero | Will Harrison |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 

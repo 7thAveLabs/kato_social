@@ -427,5 +427,52 @@
   ],
   "end": "Kato *matches it* for you.",
   "theme": "page"
+ },
+ "all_match": {
+  "kind": "match",
+  "head": "Everything matched.\n*Who checked?*",
+  "pairs": [
+   [
+    "$1,482.00",
+    "$1,482.00",
+    true
+   ],
+   [
+    "$267.80",
+    "$267.80",
+    true
+   ],
+   [
+    "$3,095.50",
+    "$3,095.50",
+    true
+   ]
+  ],
+  "end": "Checked, posted,\n*reconciled.*",
+  "theme": "bone"
+ },
+ "stay_late": {
+  "kind": "chat",
+  "title": "Thursday, 4:50 pm",
+  "msgs": [
+   [
+    "l",
+    "Can you stay late? The EOB stack is back."
+   ],
+   [
+    "r",
+    "Third Thursday in a row."
+   ],
+   [
+    "l",
+    "I know. I owe you one."
+   ],
+   [
+    "k",
+    "Stack is posted. Deposits verified. Nobody stays late."
+   ]
+  ],
+  "end": "Leave at\n*five.*",
+  "theme": "wash"
  }
 }
