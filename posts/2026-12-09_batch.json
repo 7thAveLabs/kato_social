@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2026-12-09_read_an_eob",
+  "date": "2026-12-09",
+  "pillar": "Education carousel",
+  "caption": "How to read an EOB: billed amount, allowed amount, adjustment, payer payment, patient portion. Every line has to be posted correctly.\n\nKato handles the payment posting and checks each payment against the bank deposit.\n\nSend this to whoever handles payment posting at your practice.\n\n#dentalbilling #dentalofficemanager #paymentposting",
+  "slides": [
+   {
+    "headline": "How to read\n*an EOB.*",
+    "sub": "Five lines, in plain words."
+   },
+   {
+    "num": "1",
+    "headline": "*Billed amount.* What your office charged for the procedure.",
+    "size": "s"
+   },
+   {
+    "num": "2",
+    "headline": "*Allowed amount.* The most the plan recognizes for that procedure.",
+    "size": "s"
+   },
+   {
+    "num": "3",
+    "headline": "*Adjustment.* The difference you write off under your contract with the payer.",
+    "size": "s"
+   },
+   {
+    "num": "4",
+    "headline": "*Payer payment* is what the payer sends. *Patient portion* is what is left to collect.",
+    "size": "s"
+   },
+   {
+    "theme": "dark",
+    "headline": "Kato handles\n*the posting.*",
+    "size": "m",
+    "sub": "And checks each payment against the bank deposit."
+   }
+  ]
+ }
+]

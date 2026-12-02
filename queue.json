@@ -937,5 +937,70 @@
   "media_id": null,
   "posted_at": null,
   "post_time": "17:54"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 1,
+  "networks": [
+   "instagram",
+   "facebook",
+   "linkedin"
+  ],
+  "id": "2026-12-09_eob_stack",
+  "pillar": "Video",
+  "type": "video",
+  "animation": "eob_stack",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-09_eob_stack.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-09_eob_stack_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_eob_stack_fallback.jpg",
+  "caption": "Another day, another stack of EOBs. That is how payment posting piles up at a dental practice.\n\nKato handles payment posting and reconciliation, so the stack is not yours to work through.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #practiceowner",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "08:22"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-09_lunch_back",
+  "pillar": "Reel: clock",
+  "type": "video",
+  "animation": "lunch_back",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-09_lunch_back.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-09_lunch_back_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_lunch_back_fallback.jpg",
+  "caption": "The lunch break at a dental practice often goes to matching deposits to EOBs.\n\nKato handles payment posting and reconciliation, so lunch can be lunch.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:09"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-09_read_an_eob",
+  "pillar": "Education carousel",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_read_an_eob_1.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_read_an_eob_2.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_read_an_eob_3.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_read_an_eob_4.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_read_an_eob_5.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-09_read_an_eob_6.jpg"
+  ],
+  "caption": "How to read an EOB: billed amount, allowed amount, adjustment, payer payment, patient portion. Every line has to be posted correctly.\n\nKato handles the payment posting and checks each payment against the bank deposit.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #paymentposting",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "19:12"
  }
 ]

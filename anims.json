@@ -474,5 +474,26 @@
   ],
   "end": "Leave at\n*five.*",
   "theme": "wash"
+ },
+ "eob_stack": {
+  "words": [
+   "Another day,",
+   "another",
+   "stack",
+   "<em>of EOBs.</em>"
+  ],
+  "theme": "bone",
+  "sub": "Kato handles payment posting.",
+  "step": 60,
+  "size": 150
+ },
+ "lunch_back": {
+  "kind": "clock",
+  "top": "The lunch break that goes\nto matching deposits.",
+  "end": "Take *lunch.*",
+  "frm": 780,
+  "to": 720,
+  "theme": "wash",
+  "sub": "We take care of the billing."
  }
 }
