@@ -489,9 +489,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-01_ask_kato_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-01_ask_kato_fallback.jpg",
   "caption": "\"Are we caught up on payer payments?\" is now a text.\n\nAsk Kato and get a straight answer: what posted, what was verified, and what is flagged.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #dentalofficemanager #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-01T12:26:00-05:00",
   "post_time": "11:26"
  },
  {
@@ -509,9 +509,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-01_reconciled_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-01_reconciled_fallback.jpg",
   "caption": "Reconciled, defined: the remittance, the bank deposit and the ledger all agree. Not two out of three.\n\nKato never marks a payment reconciled on a guess.\n.\n.\n.\n.\n.\n#dentalbilling #reconciliation #dentalofficemanager",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-01T19:16:00-05:00",
   "post_time": "18:16"
  },
  {
@@ -523,9 +523,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-21_stay_informed.jpg"
   ],
   "caption": "See the result without chasing the update.\n\nKato does the posting and reconciliation, then tells you where things stand.\n.\n.\n.\n.\n.\n#dentalpractice #practiceowner #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-02T09:18:00-05:00",
   "post_time": "08:18",
   "slot": 1,
   "networks": [
