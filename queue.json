@@ -549,9 +549,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-02_month_end_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-02_month_end_fallback.jpg",
   "caption": "Month-end close is mostly a hunt: unposted payments, unmatched deposits, a ledger that is off.\n\nKato handles payment posting and reconciliation, so there is less to hunt for.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalbilling #practiceowner",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-02T12:55:00-05:00",
   "post_time": "11:55"
  },
  {
@@ -569,9 +569,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-02_who_posts_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-02_who_posts_fallback.jpg",
   "caption": "Who posts payments when the office manager is out? Usually, it waits. So does the reconciliation.\n\nWith Kato, it does not wait on anyone's calendar.\n.\n.\n.\n.\n.\n#practiceowner #dentalofficemanager #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-02T19:10:00-05:00",
   "post_time": "18:10"
  },
  {
@@ -586,9 +586,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-28_when_records_dont_match_4.jpg"
   ],
   "caption": "Sometimes the remittance and the deposit don't line up.\n\nKato flags it and leaves it unresolved until the money is verified. Nothing gets marked reconciled on a guess.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalbilling #reconciliation #dentalpractice",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-03T09:25:00-05:00",
   "post_time": "08:25",
   "slot": 1,
   "networks": [
