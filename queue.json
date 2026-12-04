@@ -612,9 +612,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-03_bulk_payment_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-03_bulk_payment_fallback.jpg",
   "caption": "Bulk payment, defined: one deposit from a payer that covers many patients' claims. Someone has to split it across every ledger.\n\nKato posts each payment where it belongs.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-03T12:39:00-05:00",
   "post_time": "11:39"
  },
  {
@@ -632,9 +632,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-03_says_paid_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-03_says_paid_fallback.jpg",
   "caption": "The EOB says paid. It is not paid until the money lands in the bank.\n\nKato checks the remittance against the deposit before anything is called reconciled.\n.\n.\n.\n.\n.\n#dentalbilling #dentalpractice #dentalofficemanager",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-03T18:51:00-05:00",
   "post_time": "17:51"
  },
  {
@@ -646,9 +646,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-07_stat_dropping_networks.jpg"
   ],
   "caption": "More than one in three dentists told the ADA Health Policy Institute they plan to drop some insurance networks in 2026.\n\nGetting paid by payers has become its own job. Kato is built to take the posting and reconciliation part of it off your hands.\n.\n.\n.\n.\n.\n#dentalbilling #dentist #dentalpractice",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-04T08:34:00-05:00",
   "post_time": "07:34",
   "slot": 1,
   "networks": [
