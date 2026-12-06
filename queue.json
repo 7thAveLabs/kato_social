@@ -1002,5 +1002,257 @@
   "media_id": null,
   "posted_at": null,
   "post_time": "19:12"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 1,
+  "networks": [
+   "instagram",
+   "facebook",
+   "linkedin"
+  ],
+  "id": "2026-12-10_post_one_payment",
+  "pillar": "Education carousel",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_1.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_2.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_3.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_4.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_5.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_6.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_post_one_payment_7.jpg"
+  ],
+  "caption": "Posting one payer payment takes five steps: open the remittance, find the deposit, apply each payment, record the adjustments, check what is left.\n\nKato handles payment posting and reconciliation for your dental practice, so those steps come off your list.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#paymentposting #dentalofficemanager #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "08:27"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-10_coordinator_thursday",
+  "pillar": "Reel: day blocks",
+  "type": "video",
+  "animation": "coordinator_thursday",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-10_coordinator_thursday.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-10_coordinator_thursday_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_coordinator_thursday_fallback.jpg",
+  "caption": "A billing coordinator's Thursday: patient balances, payer calls, treatment estimates and a stack of EOBs to post.\n\nKato handles payment posting and reconciliation, so that last block comes off the day.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #paymentposting",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:16"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-10_unposted_week",
+  "pillar": "Reel: texting Kato",
+  "type": "video",
+  "animation": "unposted_week",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-10_unposted_week.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-10_unposted_week_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-10_unposted_week_fallback.jpg",
+  "caption": "\"Anything unposted from this week?\" On a Thursday night, that is one text to Kato.\n\nIt answers with what posted, what was verified and what is flagged.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #dentalofficemanager #paymentposting",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "18:50"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 1,
+  "networks": [
+   "instagram",
+   "facebook",
+   "linkedin"
+  ],
+  "id": "2026-12-11_evenings",
+  "pillar": "Video",
+  "type": "video",
+  "animation": "evenings",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-11_evenings.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-11_evenings_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-11_evenings_fallback.jpg",
+  "caption": "Evenings are not billing hours, but payment posting at a dental practice keeps ending up there.\n\nKato handles payment posting and reconciliation, so the evening stays yours.\n.\n.\n.\n.\n.\n#dentalpractice #practiceowner #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "08:09"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-11_wont_match",
+  "pillar": "Reel: to-do list",
+  "type": "video",
+  "animation": "wont_match",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-11_wont_match.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-11_wont_match_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-11_wont_match_fallback.jpg",
+  "caption": "One deposit that won't match its remittance can eat an afternoon at a dental practice.\n\nKato checks every deposit against its remittance and flags the ones that do not match.\n.\n.\n.\n.\n.\n#dentalofficemanager #reconciliation #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "12:09"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-11_unapplied",
+  "pillar": "Reel: definition",
+  "type": "video",
+  "animation": "unapplied",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-11_unapplied.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-11_unapplied_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-11_unapplied_fallback.jpg",
+  "caption": "Unapplied payment, defined: money received but not yet applied to a charge. It sits on the account until someone posts it.\n\nKato posts each payment to the claim it pays.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "18:09"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 1,
+  "networks": [
+   "instagram",
+   "facebook",
+   "linkedin"
+  ],
+  "id": "2026-12-12_nothing_to_catch_up",
+  "pillar": "Photo",
+  "type": "image",
+  "images": [
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-12_nothing_to_catch_up.jpg"
+  ],
+  "caption": "Nothing left to catch up on. That is what a Saturday should feel like for a practice owner.\n\nKato handles payment posting and reconciliation for your dental practice.\n.\n.\n.\n.\n.\n#practiceowner #dentist #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "07:35"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-12_posted_or_received",
+  "pillar": "Reel: question",
+  "type": "video",
+  "animation": "posted_or_received",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-12_posted_or_received.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-12_posted_or_received_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-12_posted_or_received_fallback.jpg",
+  "caption": "Is it posted, or just received? An EOB in the inbox is not a payment on the ledger.\n\nKato handles payment posting for your dental practice, so nothing sits at received.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:34"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-12_weeks_last",
+  "pillar": "Reel: match",
+  "type": "video",
+  "animation": "weeks_last",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-12_weeks_last.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-12_weeks_last_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-12_weeks_last_fallback.jpg",
+  "caption": "The week's last payer deposits came in. Did they all match their remittances?\n\nKato checks each one and flags what is missing, so the weekend starts with an answer.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #reconciliation #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "17:40"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 1,
+  "networks": [
+   "instagram",
+   "facebook",
+   "linkedin"
+  ],
+  "id": "2026-12-13_close_the_month",
+  "pillar": "Education carousel",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_close_the_month_1.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_close_the_month_2.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_close_the_month_3.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_close_the_month_4.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_close_the_month_5.jpg",
+   "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_close_the_month_6.jpg"
+  ],
+  "caption": "Four checks before you close the month: every remittance posted, every payment backed by a deposit, every deposit explained, and every mismatch flagged.\n\nKato handles payment posting and reconciliation, including all four.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalofficemanager #reconciliation #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "08:02"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 2,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-13_fridays_eobs",
+  "pillar": "Reel: thread",
+  "type": "video",
+  "animation": "fridays_eobs",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-13_fridays_eobs.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-13_fridays_eobs_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_fridays_eobs_fallback.jpg",
+  "caption": "Friday's EOBs should not be Monday's first job.\n\nKato handles payment posting and reconciliation, so the week starts with nothing waiting.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #paymentposting",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "11:56"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": 3,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "id": "2026-12-13_keep_sunday",
+  "pillar": "Reel: clock",
+  "type": "video",
+  "animation": "keep_sunday",
+  "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-13_keep_sunday.mp4",
+  "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-13_keep_sunday_cover.jpg",
+  "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-13_keep_sunday_fallback.jpg",
+  "caption": "Sunday evening is not catch-up time for billing.\n\nKato handles payment posting and reconciliation for your dental practice, so Sunday stays Sunday.\n.\n.\n.\n.\n.\n#practiceowner #dentist #dentalbilling",
+  "status": "queued",
+  "media_id": null,
+  "posted_at": null,
+  "post_time": "18:34"
  }
 ]

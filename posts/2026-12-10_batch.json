@@ -1,0 +1,101 @@
+[
+ {
+  "id": "2026-12-10_post_one_payment",
+  "date": "2026-12-10",
+  "pillar": "Education carousel",
+  "caption": "Posting one payer payment takes five steps: open the remittance, find the deposit, apply each payment, record the adjustments, check what is left.\n\nKato handles payment posting and reconciliation for your dental practice, so those steps come off your list.\n\nSend this to whoever handles payment posting at your practice.\n\n#paymentposting #dentalofficemanager #dentalbilling",
+  "slides": [
+   {
+    "headline": "What it takes\nto post\n*one payer payment.*",
+    "sub": "Five steps, every time."
+   },
+   {
+    "num": "1",
+    "headline": "*Open the remittance.* The EOB or ERA that says what the payer paid, and for which claims.",
+    "size": "s"
+   },
+   {
+    "num": "2",
+    "headline": "*Find the deposit.* The matching amount in the practice's bank account.",
+    "size": "s"
+   },
+   {
+    "num": "3",
+    "headline": "*Apply each payment.* To the right patient and the right procedure.",
+    "size": "s"
+   },
+   {
+    "num": "4",
+    "headline": "*Record the adjustments.* The contractual write-off, with its reason.",
+    "size": "s"
+   },
+   {
+    "num": "5",
+    "headline": "*Check what is left.* The patient portion, or something that needs a closer look.",
+    "size": "s"
+   },
+   {
+    "theme": "dark",
+    "headline": "Kato takes this\n*off your list.*",
+    "size": "m",
+    "sub": "Payment posting and reconciliation for dental practices."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12_nothing_to_catch_up",
+  "date": "2026-12-12",
+  "pillar": "Photo",
+  "caption": "Nothing left to catch up on. That is what a Saturday should feel like for a practice owner.\n\nKato handles payment posting and reconciliation for your dental practice.\n\n#practiceowner #dentist #dentalbilling",
+  "slides": [
+   {
+    "photo": "lake_autumn",
+    "stagger": [
+     "Saturday,",
+     "with nothing",
+     "*to catch up on.*"
+    ],
+    "step": 60,
+    "fs": 112
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13_close_the_month",
+  "date": "2026-12-13",
+  "pillar": "Education carousel",
+  "caption": "Four checks before you close the month: every remittance posted, every payment backed by a deposit, every deposit explained, and every mismatch flagged.\n\nKato handles payment posting and reconciliation, including all four.\n\nSend this to whoever handles payment posting at your practice.\n\n#dentalofficemanager #reconciliation #dentalbilling",
+  "slides": [
+   {
+    "headline": "Four checks\nbefore you\n*close the month.*",
+    "sub": "For whoever handles payment posting."
+   },
+   {
+    "num": "1",
+    "headline": "*Every remittance is posted.* Nothing received is still sitting in an inbox.",
+    "size": "s"
+   },
+   {
+    "num": "2",
+    "headline": "*Every posted payment has a deposit.* Paid on paper is not paid.",
+    "size": "s"
+   },
+   {
+    "num": "3",
+    "headline": "*Every deposit has a remittance.* Money with no explanation is not finished.",
+    "size": "s"
+   },
+   {
+    "num": "4",
+    "headline": "*Every mismatch is flagged.* Not forced, and not guessed.",
+    "size": "s"
+   },
+   {
+    "theme": "dark",
+    "headline": "Kato runs\n*all four.*",
+    "size": "m",
+    "sub": "Payment posting and reconciliation for dental practices."
+   }
+  ]
+ }
+]
