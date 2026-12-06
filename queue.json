@@ -753,9 +753,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-05_after_close_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-05_after_close_fallback.jpg",
   "caption": "The hour after close usually goes to the EOB stack.\n\nKato handles payment posting and reconciliation, so the dental practice locks up on time.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-05T19:48:00-05:00",
   "post_time": "18:48"
  },
  {
@@ -767,9 +767,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-08_billing_is_ours.jpg"
   ],
   "caption": "You look after patients. We take care of the billing.\n\nPayment posting and reconciliation for dental practices, handled by Kato.\n.\n.\n.\n.\n.\n#dentalpractice #dentalbilling #practiceowner",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-06T09:41:00-05:00",
   "post_time": "08:41",
   "slot": 1,
   "networks": [
@@ -793,9 +793,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-06_monday_list_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-06_monday_list_fallback.jpg",
   "caption": "Monday morning usually starts with the weekend's EOBs and Friday's deposits.\n\nKato handles payment posting and reconciliation for your dental practice, so Monday starts caught up.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-06T12:08:00-05:00",
   "post_time": "11:08"
  },
  {
