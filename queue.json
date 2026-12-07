@@ -813,9 +813,9 @@
   "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-06_friday_deposits_cover.jpg",
   "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-06_friday_deposits_fallback.jpg",
   "caption": "Did Friday's payer deposits come in? On a Sunday night, that question usually waits until morning.\n\nText Kato and it tells you what was verified, what posted and what is flagged.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #dentalbilling #paymentposting",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-06T20:08:00-05:00",
   "post_time": "19:08"
  },
  {
@@ -827,9 +827,9 @@
    "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-11-30_less_chasing.jpg"
   ],
   "caption": "Less time checking whether billing got done. More time for the work you trained for.\n.\n.\n.\n.\n.\n#dentist #dentalpractice #dentalbilling",
-  "status": "queued",
+  "status": "posted",
   "media_id": null,
-  "posted_at": null,
+  "posted_at": "2026-12-07T09:46:00-05:00",
   "post_time": "08:46",
   "slot": 1,
   "networks": [
