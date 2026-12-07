@@ -1,669 +1,742 @@
 {
- "better_things": {
-  "words": [
-   "Your day",
-   "has",
-   "<em>better things</em>",
-   "in it."
-  ],
-  "theme": "blur",
-  "sub": "We take care of the billing.",
-  "step": 70,
-  "size": 132,
-  "music": "swell",
-  "sound": "_snd_better"
- },
- "fri_list": {
-  "kind": "todo",
-  "title": "Friday, 4:45 pm",
-  "items": [
-   "Go through the EOBs",
-   "Match them to deposits",
-   "Post every payment",
-   "Find the missing one"
-  ],
-  "end": "Or just\n*go home.*",
-  "sub": "Kato handles payment posting and reconciliation.",
-  "theme": "wash"
- },
- "did_it_post": {
-  "kind": "chat",
-  "title": "Front desk",
-  "msgs": [
-   [
-    "l",
-    "Did Tuesday's payer payment ever hit the bank?"
-   ],
-   [
-    "r",
-    "No idea. Can you check?"
-   ],
-   [
-    "l",
-    "After this stack of EOBs."
-   ],
-   [
-    "k",
-    "Deposit verified. Payments posted. One flagged for you."
-   ]
-  ],
-  "end": "Nobody has to\n*go check.*",
-  "theme": "bone"
- },
- "take_it_back": {
-  "kind": "clock",
-  "top": "The evening that goes to\nposting payments.",
-  "end": "Take it *back.*",
-  "frm": 1180,
-  "to": 1020,
-  "theme": "dusk",
-  "sub": "We take care of the billing."
- },
- "era": {
-  "kind": "define",
-  "term": "ERA",
-  "pos": "noun, dental billing",
-  "lines": [
-   "Electronic remittance advice.",
-   "The payer's note saying what it paid, and why.",
-   "It is *not* the money."
-  ],
-  "end": "The deposit is the money. Kato checks both.",
-  "theme": "wash"
- },
- "three_checks": {
-  "kind": "match",
-  "head": "What the payer said.\n*What the bank got.*",
-  "pairs": [
-   [
-    "$1,240.00",
-    "$1,240.00",
-    true
-   ],
-   [
-    "$386.50",
-    "$386.50",
-    true
-   ],
-   [
-    "$912.00",
-    "No deposit yet",
-    false
-   ]
-  ],
-  "end": "Two reconciled. One flagged.\n*Zero guesses.*",
-  "theme": "page"
- },
- "why_no_match": {
-  "kind": "typed",
-  "q": "Why doesn't the deposit match the EOB?",
-  "a": [
-   "Bulk payments. Adjustments. A payment that never arrived.",
-   "Someone has to find out which."
-  ],
-  "end": "Kato does the *finding.*",
-  "theme": "ink"
- },
- "office_afternoon": {
-  "kind": "bars",
-  "title": "An office manager's\n*afternoon.*",
-  "segs": [
-   [
-    "Patients at the desk",
-    0.28,
-    0.4
-   ],
-   [
-    "Phones",
-    0.2,
-    0.28
-   ],
-   [
-    "Tomorrow's schedule",
-    0.2,
-    0.32
-   ],
-   [
-    "Payment posting",
-    0.32,
-    0
-   ]
-  ],
-  "end": "One block, *handled.*",
-  "theme": "bone"
- },
- "owner_asks": {
-  "kind": "chat",
-  "title": "Sunday, 9:12 pm",
-  "msgs": [
-   [
-    "r",
-    "Are we caught up on payer payments?"
-   ],
-   [
-    "l",
-    "Mostly. Two deposits I can't match yet."
-   ],
-   [
-    "r",
-    "Which ones?"
-   ],
-   [
-    "k",
-    "Both flagged. Everything else is posted."
-   ]
-  ],
-  "end": "Know *before*\nyou ask.",
-  "theme": "dusk"
- },
- "reconciled": {
-  "kind": "define",
-  "term": "Reconciled",
-  "pos": "adjective, dental billing",
-  "lines": [
-   "The remittance, the bank deposit and the ledger all agree.",
-   "Not two out of three."
-  ],
-  "end": "Kato never marks it reconciled on a guess.",
-  "theme": "bone",
-  "size": 168
- },
- "month_end": {
-  "kind": "todo",
-  "title": "Month-end close",
-  "items": [
-   "Find unposted payments",
-   "Match the deposits",
-   "Fix the ledger",
-   "Explain the difference"
-  ],
-  "end": "Month-end,\n*minus the hunt.*",
-  "sub": "Kato handles payment posting and reconciliation.",
-  "theme": "page"
- },
- "who_posts": {
-  "kind": "typed",
-  "q": "Who posts payments when the office manager is out?",
-  "a": [
-   "Usually, it waits.",
-   "So does the reconciliation."
-  ],
-  "end": "With Kato, it *doesn't wait.*",
-  "theme": "dusk",
-  "size": 96
- },
- "bulk_payment": {
-  "kind": "define",
-  "term": "Bulk payment",
-  "pos": "noun, dental billing",
-  "lines": [
-   "One deposit from a payer that covers many patients' claims.",
-   "Someone has to split it across every ledger."
-  ],
-  "end": "Kato posts each payment where it belongs.",
-  "theme": "ink",
-  "size": 142
- },
- "says_paid": {
-  "kind": "typed",
-  "q": "The EOB says paid. Is it?",
-  "a": [
-   "Not until it lands in the bank.",
-   "Remittance first. Deposit second. Sometimes never."
-  ],
-  "end": "Kato checks the *bank.*",
-  "theme": "wash",
-  "size": 120
- },
- "caught_up": {
-  "kind": "phone",
-  "contact": "Front desk",
-  "avatar": "FD",
-  "msgs": [
-   [
-    "u",
-    "Are we caught up on payer payments?"
-   ],
-   [
-    "k",
-    "Yes. Kato posted 14 this week and verified every deposit."
-   ],
-   [
-    "u",
-    "Anything I need to look at?"
-   ],
-   [
-    "k",
-    "One. A $912.00 remittance with no deposit yet. Kato flagged it this morning."
-   ],
-   [
-    "u",
-    "Thanks."
-   ]
-  ],
-  "end": "Know *before*\nyou ask.",
-  "sub": "Kato handles payment posting and reconciliation.",
-  "clock_time": "9:12",
-  "theme": "ink"
- },
- "ask_kato": {
-  "kind": "phone",
-  "contact": "Kato",
-  "avatar": "k.",
-  "msgs": [
-   [
-    "u",
-    "Are we caught up on payer payments?"
-   ],
-   [
-    "k",
-    "Yes. 14 payments posted this week, every deposit verified."
-   ],
-   [
-    "u",
-    "Anything I need to look at?"
-   ],
-   [
-    "k",
-    "One. A $912.00 remittance with no deposit yet. Flagged, and I'm watching the bank."
-   ],
-   [
-    "u",
-    "Thanks."
-   ]
-  ],
-  "end": "Just\n*text*\nKato.",
-  "sub": "Ask about your payments the way you'd ask a person.",
-  "clock_time": "9:12",
-  "theme": "ink"
- },
- "deposits_match": {
-  "kind": "match",
-  "head": "Three payer deposits.\n*Do they all match?*",
-  "pairs": [
-   [
-    "$2,118.40",
-    "$2,118.40",
-    true
-   ],
-   [
-    "$540.00",
-    "$540.00",
-    true
-   ],
-   [
-    "$1,376.25",
-    "$1,276.25",
-    false
-   ]
-  ],
-  "end": "Two match. One came in short.\n*Flagged for you.*",
-  "theme": "wash"
- },
- "eobs_posted": {
-  "kind": "chat",
-  "title": "Office manager",
-  "msgs": [
-   [
-    "l",
-    "Heading out. Did today's EOBs get posted?"
-   ],
-   [
-    "r",
-    "Not yet. I was at the desk all day."
-   ],
-   [
-    "l",
-    "So tonight, then?"
-   ],
-   [
-    "k",
-    "Already posted. Deposits verified. Nothing waiting."
-   ]
-  ],
-  "end": "Tonight is\n*yours.*",
-  "theme": "dusk"
- },
- "owner_saturday": {
-  "kind": "bars",
-  "title": "A practice owner's\n*Saturday.*",
-  "segs": [
-   [
-    "Family",
-    0.3,
-    0.42
-   ],
-   [
-    "Errands",
-    0.18,
-    0.24
-   ],
-   [
-    "A long walk",
-    0.2,
-    0.34
-   ],
-   [
-    "Catching up on EOBs",
-    0.32,
-    0
-   ]
-  ],
-  "end": "Saturday, *all of it.*",
-  "theme": "wash"
- },
- "after_close": {
-  "kind": "clock",
-  "top": "The hour after close\nthat goes to the EOB stack.",
-  "end": "Lock up *on time.*",
-  "frm": 1095,
-  "to": 1020,
-  "theme": "ink",
-  "sub": "Kato handles payment posting."
- },
- "monday_list": {
-  "kind": "todo",
-  "title": "Monday, 8:00 am",
-  "items": [
-   "Sort the weekend's EOBs",
-   "Check Friday's deposits",
-   "Post what came in",
-   "Track down what didn't"
-  ],
-  "end": "Start Monday\n*caught up.*",
-  "sub": "Kato handles payment posting and reconciliation.",
-  "theme": "bone"
- },
- "friday_deposits": {
-  "kind": "phone",
-  "contact": "Kato",
-  "avatar": "k.",
-  "msgs": [
-   [
-    "u",
-    "Did Friday's payer deposits come in?"
-   ],
-   [
-    "k",
-    "Yes. Three deposits, each verified against its remittance."
-   ],
-   [
-    "u",
-    "And the payments?"
-   ],
-   [
-    "k",
-    "All posted. One deposit came in $100.00 short, so I flagged it for you."
-   ],
-   [
-    "u",
-    "Good to know."
-   ]
-  ],
-  "end": "Sunday night,\n*answered.*",
-  "sub": "Kato handles payment posting and reconciliation.",
-  "clock_time": "8:47",
-  "stamp": "Today 8:47 PM",
-  "theme": "ink"
- },
- "eft": {
-  "kind": "define",
-  "term": "EFT",
-  "pos": "noun, dental billing",
-  "lines": [
-   "Electronic funds transfer.",
-   "The payer's payment, sent straight to your bank.",
-   "It arrives apart from the remittance that *explains* it."
-  ],
-  "end": "Kato matches each deposit to its remittance.",
-  "theme": "dusk"
- },
- "which_payer": {
-  "kind": "typed",
-  "q": "Which payer is this deposit from?",
-  "a": [
-   "The bank line shows an amount and not much else.",
-   "Someone has to trace it back to a remittance."
-  ],
-  "end": "Kato *matches it* for you.",
-  "theme": "page"
- },
- "all_match": {
-  "kind": "match",
-  "head": "Everything matched.\n*Who checked?*",
-  "pairs": [
-   [
-    "$1,482.00",
-    "$1,482.00",
-    true
-   ],
-   [
-    "$267.80",
-    "$267.80",
-    true
-   ],
-   [
-    "$3,095.50",
-    "$3,095.50",
-    true
-   ]
-  ],
-  "end": "Checked, posted,\n*reconciled.*",
-  "theme": "bone"
- },
- "stay_late": {
-  "kind": "chat",
-  "title": "Thursday, 4:50 pm",
-  "msgs": [
-   [
-    "l",
-    "Can you stay late? The EOB stack is back."
-   ],
-   [
-    "r",
-    "Third Thursday in a row."
-   ],
-   [
-    "l",
-    "I know. I owe you one."
-   ],
-   [
-    "k",
-    "Stack is posted. Deposits verified. Nobody stays late."
-   ]
-  ],
-  "end": "Leave at\n*five.*",
-  "theme": "wash"
- },
- "eob_stack": {
-  "words": [
-   "Another day,",
-   "another",
-   "stack",
-   "<em>of EOBs.</em>"
-  ],
-  "theme": "bone",
-  "sub": "Kato handles payment posting.",
-  "step": 60,
-  "size": 150
- },
- "lunch_back": {
-  "kind": "clock",
-  "top": "The lunch break that goes\nto matching deposits.",
-  "end": "Take *lunch.*",
-  "frm": 780,
-  "to": 720,
-  "theme": "wash",
-  "sub": "We take care of the billing."
- },
- "coordinator_thursday": {
-  "kind": "bars",
-  "title": "A billing coordinator's\n*Thursday.*",
-  "segs": [
-   [
-    "Patient balances",
-    0.24,
-    0.36
-   ],
-   [
-    "Payer calls",
-    0.2,
-    0.3
-   ],
-   [
-    "Treatment estimates",
-    0.2,
-    0.34
-   ],
-   [
-    "Posting EOBs",
-    0.36,
-    0
-   ]
-  ],
-  "end": "Thursday, *lighter.*",
-  "theme": "wash",
-  "sub": "Kato handles payment posting."
- },
- "unposted_week": {
-  "kind": "phone",
-  "contact": "Kato",
-  "avatar": "k.",
-  "msgs": [
-   [
-    "u",
-    "Anything unposted from this week?"
-   ],
-   [
-    "k",
-    "No. Every payment on this week's remittances is posted."
-   ],
-   [
-    "u",
-    "Did the deposits all show up?"
-   ],
-   [
-    "k",
-    "All but one. A $648.20 remittance has no deposit yet, so I flagged it."
-   ],
-   [
-    "u",
-    "Thanks, that's all I needed."
-   ]
-  ],
-  "end": "Thursday night,\n*settled.*",
-  "sub": "Kato handles payment posting and reconciliation.",
-  "clock_time": "8:36",
-  "stamp": "Today 8:36 PM",
-  "theme": "ink"
- },
- "evenings": {
-  "words": [
-   "Evenings",
-   "are",
-   "not",
-   "<em>billing hours.</em>"
-  ],
-  "theme": "dusk",
-  "sub": "Kato handles payment posting.",
-  "step": 50,
-  "size": 140
- },
- "wont_match": {
-  "kind": "todo",
-  "title": "The deposit that won't match",
-  "items": [
-   "Find its remittance",
-   "Compare every line",
-   "Check the adjustments",
-   "Post what you can"
-  ],
-  "end": "Or let Kato\n*flag it.*",
-  "sub": "Kato checks every deposit against its remittance.",
-  "theme": "bone"
- },
- "unapplied": {
-  "kind": "define",
-  "term": "Unapplied payment",
-  "pos": "noun, dental billing",
-  "lines": [
-   "A payment received but not yet applied to a charge.",
-   "It sits on the account until someone *posts* it."
-  ],
-  "end": "Kato posts each payment to the claim it pays.",
-  "theme": "page",
-  "size": 116
- },
- "posted_or_received": {
-  "kind": "typed",
-  "q": "Is it posted, or just received?",
-  "a": [
-   "An EOB in the inbox is not a payment on the ledger.",
-   "Someone still has to post it."
-  ],
-  "end": "Kato *posts it.*",
-  "theme": "bone",
-  "size": 104
- },
- "weeks_last": {
-  "kind": "match",
-  "head": "The week's last deposits.\n*Did they match?*",
-  "pairs": [
-   [
-    "$684.00",
-    "$684.00",
-    true
-   ],
-   [
-    "$1,912.30",
-    "$1,912.30",
-    true
-   ],
-   [
-    "$455.75",
-    "$455.75",
-    true
-   ],
-   [
-    "$2,240.00",
-    "No deposit yet",
-    false
-   ]
-  ],
-  "end": "Three verified. One flagged.\n*Weekend intact.*",
-  "theme": "page"
- },
- "fridays_eobs": {
-  "kind": "chat",
-  "title": "Sunday, 5:40 pm",
-  "msgs": [
-   [
-    "l",
-    "Did anyone get to Friday's EOBs?"
-   ],
-   [
-    "r",
-    "Not yet. First thing Monday."
-   ],
-   [
-    "l",
-    "That's half the morning."
-   ],
-   [
-    "k",
-    "Friday's EOBs are posted. Deposits verified."
-   ]
-  ],
-  "end": "Nothing waiting\n*for Monday.*",
-  "theme": "wash"
- },
- "keep_sunday": {
-  "kind": "clock",
-  "top": "The Sunday evening that\ngoes to catching up on billing.",
-  "end": "Keep *Sunday.*",
-  "frm": 1170,
-  "to": 1050,
-  "theme": "dusk",
-  "sub": "We take care of the billing."
- }
+  "better_things": {
+    "words": [
+      "Your day",
+      "has",
+      "<em>better things</em>",
+      "in it."
+    ],
+    "theme": "blur",
+    "sub": "We take care of the billing.",
+    "step": 70,
+    "size": 132,
+    "music": "swell",
+    "sound": "_snd_better"
+  },
+  "fri_list": {
+    "kind": "todo",
+    "title": "Friday, 4:45 pm",
+    "items": [
+      "Go through the EOBs",
+      "Match them to deposits",
+      "Post every payment",
+      "Find the missing one"
+    ],
+    "end": "Or just\n*go home.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "wash"
+  },
+  "did_it_post": {
+    "kind": "chat",
+    "title": "Front desk",
+    "msgs": [
+      [
+        "l",
+        "Did Tuesday's payer payment ever hit the bank?"
+      ],
+      [
+        "r",
+        "No idea. Can you check?"
+      ],
+      [
+        "l",
+        "After this stack of EOBs."
+      ],
+      [
+        "k",
+        "Deposit verified. Payments posted. One flagged for you."
+      ]
+    ],
+    "end": "Nobody has to\n*go check.*",
+    "theme": "bone"
+  },
+  "take_it_back": {
+    "kind": "clock",
+    "top": "The evening that goes to\nposting payments.",
+    "end": "Take it *back.*",
+    "frm": 1180,
+    "to": 1020,
+    "theme": "dusk",
+    "sub": "We take care of the billing."
+  },
+  "era": {
+    "kind": "define",
+    "term": "ERA",
+    "pos": "noun, dental billing",
+    "lines": [
+      "Electronic remittance advice.",
+      "The payer's note saying what it paid, and why.",
+      "It is *not* the money."
+    ],
+    "end": "The deposit is the money. Kato checks both.",
+    "theme": "wash"
+  },
+  "three_checks": {
+    "kind": "match",
+    "head": "What the payer said.\n*What the bank got.*",
+    "pairs": [
+      [
+        "$1,240.00",
+        "$1,240.00",
+        true
+      ],
+      [
+        "$386.50",
+        "$386.50",
+        true
+      ],
+      [
+        "$912.00",
+        "No deposit yet",
+        false
+      ]
+    ],
+    "end": "Two reconciled. One flagged.\n*Zero guesses.*",
+    "theme": "page"
+  },
+  "why_no_match": {
+    "kind": "typed",
+    "q": "Why doesn't the deposit match the EOB?",
+    "a": [
+      "Bulk payments. Adjustments. A payment that never arrived.",
+      "Someone has to find out which."
+    ],
+    "end": "Kato does the *finding.*",
+    "theme": "ink"
+  },
+  "office_afternoon": {
+    "kind": "bars",
+    "title": "An office manager's\n*afternoon.*",
+    "segs": [
+      [
+        "Patients at the desk",
+        0.28,
+        0.4
+      ],
+      [
+        "Phones",
+        0.2,
+        0.28
+      ],
+      [
+        "Tomorrow's schedule",
+        0.2,
+        0.32
+      ],
+      [
+        "Payment posting",
+        0.32,
+        0
+      ]
+    ],
+    "end": "One block, *handled.*",
+    "theme": "bone"
+  },
+  "owner_asks": {
+    "kind": "chat",
+    "title": "Sunday, 9:12 pm",
+    "msgs": [
+      [
+        "r",
+        "Are we caught up on payer payments?"
+      ],
+      [
+        "l",
+        "Mostly. Two deposits I can't match yet."
+      ],
+      [
+        "r",
+        "Which ones?"
+      ],
+      [
+        "k",
+        "Both flagged. Everything else is posted."
+      ]
+    ],
+    "end": "Know *before*\nyou ask.",
+    "theme": "dusk"
+  },
+  "reconciled": {
+    "kind": "define",
+    "term": "Reconciled",
+    "pos": "adjective, dental billing",
+    "lines": [
+      "The remittance, the bank deposit and the ledger all agree.",
+      "Not two out of three."
+    ],
+    "end": "Kato never marks it reconciled on a guess.",
+    "theme": "bone",
+    "size": 168
+  },
+  "month_end": {
+    "kind": "todo",
+    "title": "Month-end close",
+    "items": [
+      "Find unposted payments",
+      "Match the deposits",
+      "Fix the ledger",
+      "Explain the difference"
+    ],
+    "end": "Month-end,\n*minus the hunt.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "page"
+  },
+  "who_posts": {
+    "kind": "typed",
+    "q": "Who posts payments when the office manager is out?",
+    "a": [
+      "Usually, it waits.",
+      "So does the reconciliation."
+    ],
+    "end": "With Kato, it *doesn't wait.*",
+    "theme": "dusk",
+    "size": 96
+  },
+  "bulk_payment": {
+    "kind": "define",
+    "term": "Bulk payment",
+    "pos": "noun, dental billing",
+    "lines": [
+      "One deposit from a payer that covers many patients' claims.",
+      "Someone has to split it across every ledger."
+    ],
+    "end": "Kato posts each payment where it belongs.",
+    "theme": "ink",
+    "size": 142
+  },
+  "says_paid": {
+    "kind": "typed",
+    "q": "The EOB says paid. Is it?",
+    "a": [
+      "Not until it lands in the bank.",
+      "Remittance first. Deposit second. Sometimes never."
+    ],
+    "end": "Kato checks the *bank.*",
+    "theme": "wash",
+    "size": 120
+  },
+  "caught_up": {
+    "kind": "phone",
+    "contact": "Front desk",
+    "avatar": "FD",
+    "msgs": [
+      [
+        "u",
+        "Are we caught up on payer payments?"
+      ],
+      [
+        "k",
+        "Yes. Kato posted 14 this week and verified every deposit."
+      ],
+      [
+        "u",
+        "Anything I need to look at?"
+      ],
+      [
+        "k",
+        "One. A $912.00 remittance with no deposit yet. Kato flagged it this morning."
+      ],
+      [
+        "u",
+        "Thanks."
+      ]
+    ],
+    "end": "Know *before*\nyou ask.",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "9:12",
+    "theme": "ink"
+  },
+  "ask_kato": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Are we caught up on payer payments?"
+      ],
+      [
+        "k",
+        "Yes. 14 payments posted this week, every deposit verified."
+      ],
+      [
+        "u",
+        "Anything I need to look at?"
+      ],
+      [
+        "k",
+        "One. A $912.00 remittance with no deposit yet. Flagged, and I'm watching the bank."
+      ],
+      [
+        "u",
+        "Thanks."
+      ]
+    ],
+    "end": "Just\n*text*\nKato.",
+    "sub": "Ask about your payments the way you'd ask a person.",
+    "clock_time": "9:12",
+    "theme": "ink"
+  },
+  "deposits_match": {
+    "kind": "match",
+    "head": "Three payer deposits.\n*Do they all match?*",
+    "pairs": [
+      [
+        "$2,118.40",
+        "$2,118.40",
+        true
+      ],
+      [
+        "$540.00",
+        "$540.00",
+        true
+      ],
+      [
+        "$1,376.25",
+        "$1,276.25",
+        false
+      ]
+    ],
+    "end": "Two match. One came in short.\n*Flagged for you.*",
+    "theme": "wash"
+  },
+  "eobs_posted": {
+    "kind": "chat",
+    "title": "Office manager",
+    "msgs": [
+      [
+        "l",
+        "Heading out. Did today's EOBs get posted?"
+      ],
+      [
+        "r",
+        "Not yet. I was at the desk all day."
+      ],
+      [
+        "l",
+        "So tonight, then?"
+      ],
+      [
+        "k",
+        "Already posted. Deposits verified. Nothing waiting."
+      ]
+    ],
+    "end": "Tonight is\n*yours.*",
+    "theme": "dusk"
+  },
+  "owner_saturday": {
+    "kind": "bars",
+    "title": "A practice owner's\n*Saturday.*",
+    "segs": [
+      [
+        "Family",
+        0.3,
+        0.42
+      ],
+      [
+        "Errands",
+        0.18,
+        0.24
+      ],
+      [
+        "A long walk",
+        0.2,
+        0.34
+      ],
+      [
+        "Catching up on EOBs",
+        0.32,
+        0
+      ]
+    ],
+    "end": "Saturday, *all of it.*",
+    "theme": "wash"
+  },
+  "after_close": {
+    "kind": "clock",
+    "top": "The hour after close\nthat goes to the EOB stack.",
+    "end": "Lock up *on time.*",
+    "frm": 1095,
+    "to": 1020,
+    "theme": "ink",
+    "sub": "Kato handles payment posting."
+  },
+  "monday_list": {
+    "kind": "todo",
+    "title": "Monday, 8:00 am",
+    "items": [
+      "Sort the weekend's EOBs",
+      "Check Friday's deposits",
+      "Post what came in",
+      "Track down what didn't"
+    ],
+    "end": "Start Monday\n*caught up.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "bone"
+  },
+  "friday_deposits": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Did Friday's payer deposits come in?"
+      ],
+      [
+        "k",
+        "Yes. Three deposits, each verified against its remittance."
+      ],
+      [
+        "u",
+        "And the payments?"
+      ],
+      [
+        "k",
+        "All posted. One deposit came in $100.00 short, so I flagged it for you."
+      ],
+      [
+        "u",
+        "Good to know."
+      ]
+    ],
+    "end": "Sunday night,\n*answered.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "8:47",
+    "stamp": "Today 8:47 PM",
+    "theme": "ink"
+  },
+  "eft": {
+    "kind": "define",
+    "term": "EFT",
+    "pos": "noun, dental billing",
+    "lines": [
+      "Electronic funds transfer.",
+      "The payer's payment, sent straight to your bank.",
+      "It arrives apart from the remittance that *explains* it."
+    ],
+    "end": "Kato matches each deposit to its remittance.",
+    "theme": "dusk"
+  },
+  "which_payer": {
+    "kind": "typed",
+    "q": "Which payer is this deposit from?",
+    "a": [
+      "The bank line shows an amount and not much else.",
+      "Someone has to trace it back to a remittance."
+    ],
+    "end": "Kato *matches it* for you.",
+    "theme": "page"
+  },
+  "all_match": {
+    "kind": "match",
+    "head": "Everything matched.\n*Who checked?*",
+    "pairs": [
+      [
+        "$1,482.00",
+        "$1,482.00",
+        true
+      ],
+      [
+        "$267.80",
+        "$267.80",
+        true
+      ],
+      [
+        "$3,095.50",
+        "$3,095.50",
+        true
+      ]
+    ],
+    "end": "Checked, posted,\n*reconciled.*",
+    "theme": "bone"
+  },
+  "stay_late": {
+    "kind": "chat",
+    "title": "Thursday, 4:50 pm",
+    "msgs": [
+      [
+        "l",
+        "Can you stay late? The EOB stack is back."
+      ],
+      [
+        "r",
+        "Third Thursday in a row."
+      ],
+      [
+        "l",
+        "I know. I owe you one."
+      ],
+      [
+        "k",
+        "Stack is posted. Deposits verified. Nobody stays late."
+      ]
+    ],
+    "end": "Leave at\n*five.*",
+    "theme": "wash"
+  },
+  "eob_stack": {
+    "words": [
+      "Another day,",
+      "another",
+      "stack",
+      "<em>of EOBs.</em>"
+    ],
+    "theme": "bone",
+    "sub": "Kato handles payment posting.",
+    "step": 60,
+    "size": 150
+  },
+  "lunch_back": {
+    "kind": "clock",
+    "top": "The lunch break that goes\nto matching deposits.",
+    "end": "Take *lunch.*",
+    "frm": 780,
+    "to": 720,
+    "theme": "wash",
+    "sub": "We take care of the billing."
+  },
+  "coordinator_thursday": {
+    "kind": "bars",
+    "title": "A billing coordinator's\n*Thursday.*",
+    "segs": [
+      [
+        "Patient balances",
+        0.24,
+        0.36
+      ],
+      [
+        "Payer calls",
+        0.2,
+        0.3
+      ],
+      [
+        "Treatment estimates",
+        0.2,
+        0.34
+      ],
+      [
+        "Posting EOBs",
+        0.36,
+        0
+      ]
+    ],
+    "end": "Thursday, *lighter.*",
+    "theme": "wash",
+    "sub": "Kato handles payment posting."
+  },
+  "unposted_week": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Anything unposted from this week?"
+      ],
+      [
+        "k",
+        "No. Every payment on this week's remittances is posted."
+      ],
+      [
+        "u",
+        "Did the deposits all show up?"
+      ],
+      [
+        "k",
+        "All but one. A $648.20 remittance has no deposit yet, so I flagged it."
+      ],
+      [
+        "u",
+        "Thanks, that's all I needed."
+      ]
+    ],
+    "end": "Thursday night,\n*settled.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "8:36",
+    "stamp": "Today 8:36 PM",
+    "theme": "ink"
+  },
+  "evenings": {
+    "words": [
+      "Evenings",
+      "are",
+      "not",
+      "<em>billing hours.</em>"
+    ],
+    "theme": "dusk",
+    "sub": "Kato handles payment posting.",
+    "step": 50,
+    "size": 140
+  },
+  "wont_match": {
+    "kind": "todo",
+    "title": "The deposit that won't match",
+    "items": [
+      "Find its remittance",
+      "Compare every line",
+      "Check the adjustments",
+      "Post what you can"
+    ],
+    "end": "Or let Kato\n*flag it.*",
+    "sub": "Kato checks every deposit against its remittance.",
+    "theme": "bone"
+  },
+  "unapplied": {
+    "kind": "define",
+    "term": "Unapplied payment",
+    "pos": "noun, dental billing",
+    "lines": [
+      "A payment received but not yet applied to a charge.",
+      "It sits on the account until someone *posts* it."
+    ],
+    "end": "Kato posts each payment to the claim it pays.",
+    "theme": "page",
+    "size": 116
+  },
+  "posted_or_received": {
+    "kind": "typed",
+    "q": "Is it posted, or just received?",
+    "a": [
+      "An EOB in the inbox is not a payment on the ledger.",
+      "Someone still has to post it."
+    ],
+    "end": "Kato *posts it.*",
+    "theme": "bone",
+    "size": 104
+  },
+  "weeks_last": {
+    "kind": "match",
+    "head": "The week's last deposits.\n*Did they match?*",
+    "pairs": [
+      [
+        "$684.00",
+        "$684.00",
+        true
+      ],
+      [
+        "$1,912.30",
+        "$1,912.30",
+        true
+      ],
+      [
+        "$455.75",
+        "$455.75",
+        true
+      ],
+      [
+        "$2,240.00",
+        "No deposit yet",
+        false
+      ]
+    ],
+    "end": "Three verified. One flagged.\n*Weekend intact.*",
+    "theme": "page"
+  },
+  "fridays_eobs": {
+    "kind": "chat",
+    "title": "Sunday, 5:40 pm",
+    "msgs": [
+      [
+        "l",
+        "Did anyone get to Friday's EOBs?"
+      ],
+      [
+        "r",
+        "Not yet. First thing Monday."
+      ],
+      [
+        "l",
+        "That's half the morning."
+      ],
+      [
+        "k",
+        "Friday's EOBs are posted. Deposits verified."
+      ]
+    ],
+    "end": "Nothing waiting\n*for Monday.*",
+    "theme": "wash"
+  },
+  "keep_sunday": {
+    "kind": "clock",
+    "top": "The Sunday evening that\ngoes to catching up on billing.",
+    "end": "Keep *Sunday.*",
+    "frm": 1170,
+    "to": 1050,
+    "theme": "dusk",
+    "sub": "We take care of the billing."
+  },
+  "front_desk_monday": {
+    "kind": "bars",
+    "title": "A front desk's\n*Monday.*",
+    "segs": [
+      [
+        "Weekend voicemails",
+        0.22,
+        0.32
+      ],
+      [
+        "Patient check-ins",
+        0.24,
+        0.38
+      ],
+      [
+        "Tomorrow's schedule",
+        0.18,
+        0.3
+      ],
+      [
+        "Last week's EOBs",
+        0.36,
+        0
+      ]
+    ],
+    "end": "Monday, *without the backlog.*",
+    "theme": "bone",
+    "sub": "Kato handles payment posting."
+  },
+  "last_week_closed": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Did last week's payer payments all post?"
+      ],
+      [
+        "k",
+        "Yes. Every payment on last week's remittances is posted."
+      ],
+      [
+        "u",
+        "And the deposits?"
+      ],
+      [
+        "k",
+        "All verified but one. It came in $56.40 under its remittance, so I flagged it."
+      ],
+      [
+        "u",
+        "Perfect, thanks."
+      ]
+    ],
+    "end": "Last week,\n*closed out.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "11:42",
+    "stamp": "Today 11:42 AM",
+    "theme": "ink"
+  },
+  "eob": {
+    "kind": "define",
+    "term": "EOB",
+    "pos": "noun, dental billing",
+    "lines": [
+      "Explanation of benefits.",
+      "The payer's statement of what it paid on a claim, and what it did not.",
+      "Every line still has to be *posted.*"
+    ],
+    "end": "Kato posts each payment to the ledger.",
+    "theme": "dusk"
+  }
 }
