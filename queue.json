@@ -1315,5 +1315,65 @@
     "media_id": null,
     "posted_at": null,
     "post_time": "18:22"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2026-12-15_not_by_you",
+    "pillar": "Benefit line",
+    "type": "image",
+    "images": [
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-15_not_by_you.jpg"
+    ],
+    "caption": "Payment posting and reconciliation get done every day at your dental practice, without anyone on your team working through the EOBs.\n\nKato handles it, so that time goes back to patients and the practice.\n.\n.\n.\n.\n.\n#dentalbilling #practiceowner #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "posted_at": null,
+    "post_time": "07:56"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-15_tuesday_list",
+    "pillar": "Reel: to-do list",
+    "type": "video",
+    "animation": "tuesday_list",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-15_tuesday_list.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-15_tuesday_list_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-15_tuesday_list_fallback.jpg",
+    "caption": "Tuesday after lunch at a dental practice: download the ERAs, find each deposit in the bank, post every payment, and note the one that came in short.\n\nKato handles payment posting and reconciliation, so the afternoon goes back to the practice.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
+    "status": "queued",
+    "media_id": null,
+    "posted_at": null,
+    "post_time": "11:43"
+  },
+  {
+    "date": "2026-12-15",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-15_follow_home",
+    "pillar": "Video",
+    "type": "video",
+    "animation": "follow_home",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-15_follow_home.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-15_follow_home_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-15_follow_home_fallback.jpg",
+    "caption": "Billing should not follow you home from the dental practice.\n\nKato handles payment posting and reconciliation, so the evening is yours again.\n.\n.\n.\n.\n.\n#practiceowner #dentist #dentalbilling",
+    "status": "queued",
+    "media_id": null,
+    "posted_at": null,
+    "post_time": "19:05"
   }
 ]

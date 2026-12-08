@@ -738,5 +738,30 @@
     ],
     "end": "Kato posts each payment to the ledger.",
     "theme": "dusk"
+  },
+  "tuesday_list": {
+    "kind": "todo",
+    "title": "Tuesday, 1:30 pm",
+    "items": [
+      "Download the ERAs",
+      "Find each deposit in the bank",
+      "Post every payment",
+      "Note the one that's short"
+    ],
+    "end": "Tuesday afternoon,\n*given back.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "wash"
+  },
+  "follow_home": {
+    "words": [
+      "Billing",
+      "should not",
+      "follow you",
+      "<em>home.</em>"
+    ],
+    "theme": "page",
+    "sub": "Kato handles payment posting.",
+    "step": 60,
+    "size": 150
   }
 }
