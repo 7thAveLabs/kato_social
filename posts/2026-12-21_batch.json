@@ -1,0 +1,57 @@
+[
+ {
+  "id": "2026-12-21_before_the_break",
+  "date": "2026-12-21",
+  "pillar": "Education carousel",
+  "caption": "Four things to close out at your dental practice before the holiday break: post every remittance, match every payer deposit, write down what came in short, and note the payments still on their way.\n\nKato handles payment posting and reconciliation, so these come off your list.\n\nSend this to whoever handles payment posting at your practice.\n\n#dentalofficemanager #paymentposting #dentalbilling",
+  "slides": [
+   {
+    "headline": "Before the office\ncloses for\n*the holidays.*",
+    "sub": "Four things to close out."
+   },
+   {
+    "num": "1",
+    "headline": "*Post every remittance.* Nothing received should wait in an inbox until January.",
+    "size": "s"
+   },
+   {
+    "num": "2",
+    "headline": "*Match every payer deposit.* Each one found in the bank and tied to its remittance.",
+    "size": "s"
+   },
+   {
+    "num": "3",
+    "headline": "*Write down what came in short.* So it is the first thing checked, not a surprise.",
+    "size": "s"
+   },
+   {
+    "num": "4",
+    "headline": "*Note what is still on its way.* Payers keep paying while the office is closed.",
+    "size": "s"
+   },
+   {
+    "theme": "dark",
+    "headline": "Or let Kato\n*close them out.*",
+    "size": "m",
+    "sub": "Payment posting and reconciliation for dental practices."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-23_no_eobs_in_it",
+  "date": "2026-12-23",
+  "pillar": "Photo",
+  "caption": "A holiday with no EOBs waiting in it. That is what handing off the billing is for.\n\nKato handles payment posting and reconciliation for your dental practice.\n\n#practiceowner #dentalpractice #dentalbilling",
+  "slides": [
+   {
+    "photo": "lake_mountain",
+    "stagger": [
+     "A holiday",
+     "with no",
+     "*EOBs in it.*"
+    ],
+    "step": 70
+   }
+  ]
+ }
+]

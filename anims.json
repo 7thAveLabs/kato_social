@@ -763,5 +763,132 @@
     "sub": "Kato handles payment posting.",
     "step": 60,
     "size": 150
+  },
+  "month_reached": {
+    "kind": "typed",
+    "q": "Did every payer payment this month reach the bank?",
+    "a": [
+      "The remittances say what was sent.",
+      "Only the bank shows what arrived."
+    ],
+    "end": "Kato checks *both.*",
+    "theme": "ink",
+    "size": 96
+  },
+  "one_short": {
+    "kind": "match",
+    "head": "Four deposits in.\n*Is one short?*",
+    "pairs": [
+      [
+        "$912.40",
+        "$912.40",
+        true
+      ],
+      [
+        "$1,306.00",
+        "$1,306.00",
+        true
+      ],
+      [
+        "$2,118.75",
+        "$2,038.75",
+        false
+      ],
+      [
+        "$540.20",
+        "$540.20",
+        true
+      ]
+    ],
+    "end": "The short one is *flagged,*\nnot guessed.",
+    "theme": "bone"
+  },
+  "contractual_adjustment": {
+    "kind": "define",
+    "term": "Contractual adjustment",
+    "pos": "noun, dental billing",
+    "lines": [
+      "The part of your fee a payer contract says you do not collect.",
+      "Your fee minus the payer's *allowed amount.*"
+    ],
+    "end": "Kato posts it with its payment.",
+    "theme": "wash",
+    "size": 104
+  },
+  "before_friday": {
+    "kind": "chat",
+    "title": "Tuesday, 5:15 pm",
+    "msgs": [
+      [
+        "l",
+        "Can we post the EOBs before the break?"
+      ],
+      [
+        "r",
+        "If we can find an afternoon."
+      ],
+      [
+        "l",
+        "There isn't one this week."
+      ],
+      [
+        "k",
+        "They're posted. Deposits verified. One flagged."
+      ]
+    ],
+    "end": "The week before\nthe holidays, *lighter.*",
+    "theme": "bone",
+    "sub": "Kato handles payment posting and reconciliation."
+  },
+  "last_evening": {
+    "kind": "clock",
+    "top": "The last evening before\nthe break, spent posting EOBs.",
+    "end": "Keep the *evening.*",
+    "frm": 1140,
+    "to": 1020,
+    "theme": "dusk",
+    "sub": "We take care of the billing."
+  },
+  "day_before_break": {
+    "kind": "bars",
+    "title": "The day before\n*the holiday break.*",
+    "segs": [
+      [
+        "Patients",
+        0.34,
+        0.46
+      ],
+      [
+        "Rescheduling January",
+        0.2,
+        0.3
+      ],
+      [
+        "Year-end paperwork",
+        0.14,
+        0.24
+      ],
+      [
+        "Posting EOBs",
+        0.32,
+        0
+      ]
+    ],
+    "end": "Out the door *on time.*",
+    "theme": "wash",
+    "sub": "Kato handles payment posting and reconciliation."
+  },
+  "wednesday_list": {
+    "kind": "todo",
+    "title": "Wednesday, 4:30 pm",
+    "items": [
+      "Post today's ERAs",
+      "Find each payer deposit",
+      "Match them line by line",
+      "Flag what came in short"
+    ],
+    "end": "Into the break,\n*caught up.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "page"
   }
 }

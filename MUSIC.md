@@ -32,6 +32,13 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-08_stay_late | El Invernadero | Will Harrison |
 | 2026-12-09_eob_stack | You're My Sweetheart (Instrumental Version) | Ten Towers |
 | 2026-12-09_lunch_back | Night Bloom | Hara Noda |
+| 2026-12-21_month_reached | Ever After | William Claeson |
+| 2026-12-21_one_short | Lucid | Ballpoint |
+| 2026-12-22_contractual_adjustment | Figurines | Hara Noda |
+| 2026-12-22_before_friday | Skyline | Sulu |
+| 2026-12-22_last_evening | In Spite of All (Instrumental Version) | Ten Towers |
+| 2026-12-23_day_before_break | Body Of Water (Instrumental Version) | Velee |
+| 2026-12-23_wednesday_list | All Is Good | Sarah, the Illstrumentalist |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 
