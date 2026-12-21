@@ -1396,9 +1396,10 @@
       "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-21_before_the_break_6.jpg"
     ],
     "caption": "Four things to close out at your dental practice before the holiday break: post every remittance, match every payer deposit, write down what came in short, and note the payments still on their way.\n\nKato handles payment posting and reconciliation, so these come off your list.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "07:35"
+    "post_time": "07:35",
+    "posted_at": "2026-12-21T08:35:00-05:00"
   },
   {
     "date": "2026-12-21",
@@ -1415,9 +1416,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-21_month_reached_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-21_month_reached_fallback.jpg",
     "caption": "Did every payer payment this month actually reach the bank? The remittance says what a payer sent. Only the bank deposit shows what arrived.\n\nKato verifies each payer deposit against its remittance for your dental practice.\n.\n.\n.\n.\n.\n#dentalbilling #practiceowner #reconciliation",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "11:25"
+    "post_time": "11:25",
+    "posted_at": "2026-12-21T12:25:00-05:00"
   },
   {
     "date": "2026-12-21",
