@@ -1436,9 +1436,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-21_one_short_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-21_one_short_fallback.jpg",
     "caption": "Four payer deposits came in, and one is short of its remittance. Finding which one usually means comparing every line.\n\nKato checks each deposit against its remittance and flags the one that does not match.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalbilling",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "18:36"
+    "post_time": "18:36",
+    "posted_at": "2026-12-21T19:36:00-05:00"
   },
   {
     "date": "2026-12-22",
@@ -1456,9 +1457,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-22_contractual_adjustment_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-22_contractual_adjustment_fallback.jpg",
     "caption": "Contractual adjustment: the part of your fee that a payer contract says you do not collect. It is your fee minus the payer's allowed amount.\n\nKato posts each adjustment with the payment it belongs to, as part of payment posting for your dental practice.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "07:13"
+    "post_time": "07:13",
+    "posted_at": "2026-12-22T08:13:00-05:00"
   },
   {
     "date": "2026-12-22",
@@ -1475,9 +1477,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-22_before_friday_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-22_before_friday_fallback.jpg",
     "caption": "The week before the holidays has no spare afternoon for posting EOBs.\n\nKato handles payment posting and reconciliation for your dental practice, so the EOBs get posted and the deposits verified before the break.\n.\n.\n.\n.\n.\n#dentalofficemanager #dentalpractice #paymentposting",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "11:28"
+    "post_time": "11:28",
+    "posted_at": "2026-12-22T12:28:00-05:00"
   },
   {
     "date": "2026-12-22",
@@ -1554,5 +1557,183 @@
     "status": "queued",
     "media_id": null,
     "post_time": "19:22"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2026-12-24_office_closed",
+    "pillar": "Reel: typed question",
+    "type": "video",
+    "animation": "office_closed",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_office_closed.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_office_closed_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-24_office_closed_fallback.jpg",
+    "caption": "What happens to the EOBs while your dental office is closed for the holidays? Payers keep sending them, and they wait for whoever is back first.\n\nKato handles payment posting and reconciliation for your practice.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #paymentposting",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "08:40"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-24_closing_early",
+    "pillar": "Reel: matching",
+    "type": "video",
+    "animation": "closing_early",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_closing_early.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_closing_early_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-24_closing_early_fallback.jpg",
+    "caption": "Closing early today? Someone still has to check that every payer deposit agrees with its remittance.\n\nKato checks each one and flags what has not arrived.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#dentalofficemanager #reconciliation #dentalbilling",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "12:07"
+  },
+  {
+    "date": "2026-12-24",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-24_before_we_close",
+    "pillar": "Reel: text thread",
+    "type": "video",
+    "animation": "before_we_close",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_before_we_close.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_before_we_close_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-24_before_we_close_fallback.jpg",
+    "caption": "\"Anything left to post before the break?\" One text to Kato, and you can lock up.\n\nKato handles payment posting and reconciliation for your dental practice.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #paymentposting #dentalpractice",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "19:30"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2026-12-25_nobody_posting",
+    "pillar": "Photo",
+    "type": "image",
+    "images": [
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-25_nobody_posting.jpg"
+    ],
+    "caption": "Nobody at a dental practice should be posting payments today. Happy holidays from Kato.\n\nWe take care of payment posting and reconciliation, so your time off stays yours.\n.\n.\n.\n.\n.\n#dentalpractice #practiceowner #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "08:51"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-25_pancakes",
+    "pillar": "Reel: words",
+    "type": "video",
+    "animation": "pancakes",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-25_pancakes.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-25_pancakes_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-25_pancakes_fallback.jpg",
+    "caption": "The only stack worth looking at today is pancakes. The EOBs are not your job this morning.\n\nKato handles payment posting for your dental practice.\n.\n.\n.\n.\n.\n#dentalpractice #practiceowner #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "11:28"
+  },
+  {
+    "date": "2026-12-25",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-25_allowed_amount",
+    "pillar": "Reel: definition",
+    "type": "video",
+    "animation": "allowed_amount",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-25_allowed_amount.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-25_allowed_amount_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-25_allowed_amount_fallback.jpg",
+    "caption": "Allowed amount, defined: the most a payer's plan recognizes for a procedure. It is often less than your fee, and the payer's share is worked out from it.\n\nKato posts the payment and the adjustment to your dental practice's ledger.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "18:34"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2026-12-26_paid_less",
+    "pillar": "Education carousel",
+    "type": "carousel",
+    "images": [
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_1.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_2.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_3.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_4.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_5.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_6.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_paid_less_7.jpg"
+    ],
+    "caption": "Why did the payer pay less than you billed? Five common reasons on a dental EOB: the contractual adjustment, the deductible, coinsurance, the annual maximum and an alternate benefit.\n\nKato posts the payment and the adjustments that come with it.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "08:44"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-26_leftovers",
+    "pillar": "Reel: day blocks",
+    "type": "video",
+    "animation": "leftovers",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-26_leftovers.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-26_leftovers_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_leftovers_fallback.jpg",
+    "caption": "The Saturday after the holiday is for leftovers and a long nap, not the EOB pile.\n\nKato handles payment posting and reconciliation for your dental practice.\n.\n.\n.\n.\n.\n#practiceowner #dentalpractice #dentalbilling",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "11:48"
+  },
+  {
+    "date": "2026-12-26",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-26_walking_into",
+    "pillar": "Reel: message thread",
+    "type": "video",
+    "animation": "walking_into",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-26_walking_into.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-26_walking_into_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-26_walking_into_fallback.jpg",
+    "caption": "\"What are we walking into on Monday?\" After a holiday week, the answer at most dental practices is a stack of EOBs and deposits to match.\n\nKato handles payment posting and reconciliation, so Monday can just be Monday.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #reconciliation",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "18:03"
   }
 ]

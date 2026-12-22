@@ -39,6 +39,13 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-22_last_evening | In Spite of All (Instrumental Version) | Ten Towers |
 | 2026-12-23_day_before_break | Body Of Water (Instrumental Version) | Velee |
 | 2026-12-23_wednesday_list | All Is Good | Sarah, the Illstrumentalist |
+| 2026-12-24_office_closed | Noonvale | Sam Rankin |
+| 2026-12-24_closing_early | Dream Mingle | Sum Wave |
+| 2026-12-24_before_we_close | Nightcap | Auxjack |
+| 2026-12-25_pancakes | A Wishful Night | Martin Landström |
+| 2026-12-25_allowed_amount | Linger | William Claeson |
+| 2026-12-26_leftovers | Scratching My Head | Rikard From |
+| 2026-12-26_walking_into | sockervadd | bomull |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 

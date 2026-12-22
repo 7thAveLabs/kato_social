@@ -890,5 +890,149 @@
     "end": "Into the break,\n*caught up.*",
     "sub": "Kato handles payment posting and reconciliation.",
     "theme": "page"
+  },
+  "office_closed": {
+    "kind": "typed",
+    "q": "What happens to the EOBs while the office is closed?",
+    "a": [
+      "Payers keep sending them.",
+      "They wait for whoever is back first."
+    ],
+    "end": "Kato handles the *posting.*",
+    "theme": "dusk",
+    "size": 96
+  },
+  "closing_early": {
+    "kind": "match",
+    "head": "Closing early today.\n*Do the deposits agree?*",
+    "pairs": [
+      [
+        "$1,164.30",
+        "$1,164.30",
+        true
+      ],
+      [
+        "$428.00",
+        "$428.00",
+        true
+      ],
+      [
+        "$873.90",
+        "No deposit yet",
+        false
+      ]
+    ],
+    "end": "Anything missing is flagged.\n*Go home early.*",
+    "theme": "wash"
+  },
+  "before_we_close": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Anything left to post before the break?"
+      ],
+      [
+        "k",
+        "No. Every payer payment received so far is posted."
+      ],
+      [
+        "u",
+        "Were the deposits verified too?"
+      ],
+      [
+        "k",
+        "All but one. A $731.60 remittance has no deposit yet, so I flagged it."
+      ],
+      [
+        "u",
+        "Great. Closing up now."
+      ]
+    ],
+    "end": "The break\nstarts *now.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "4:52",
+    "stamp": "Today 4:52 PM",
+    "theme": "ink"
+  },
+  "pancakes": {
+    "words": [
+      "The only",
+      "stack today",
+      "should be",
+      "<em>pancakes.</em>"
+    ],
+    "theme": "blur",
+    "sub": "Kato handles the EOBs.",
+    "step": 50,
+    "size": 140
+  },
+  "allowed_amount": {
+    "kind": "define",
+    "term": "Allowed amount",
+    "pos": "noun, dental billing",
+    "lines": [
+      "The most a payer's plan recognizes for a procedure.",
+      "It is often *less* than your fee.",
+      "The payer's share is worked out from it."
+    ],
+    "end": "Kato posts the payment and the adjustment.",
+    "theme": "ink",
+    "size": 126
+  },
+  "leftovers": {
+    "kind": "bars",
+    "title": "The Saturday\n*after the holiday.*",
+    "segs": [
+      [
+        "Leftovers",
+        0.24,
+        0.34
+      ],
+      [
+        "A long nap",
+        0.2,
+        0.32
+      ],
+      [
+        "Nowhere to be",
+        0.22,
+        0.34
+      ],
+      [
+        "The EOB pile",
+        0.34,
+        0
+      ]
+    ],
+    "end": "Leftovers, *not ledgers.*",
+    "theme": "page"
+  },
+  "walking_into": {
+    "kind": "chat",
+    "title": "Saturday, 6:30 pm",
+    "msgs": [
+      [
+        "l",
+        "What are we walking into on Monday?"
+      ],
+      [
+        "r",
+        "A week of EOBs, probably."
+      ],
+      [
+        "l",
+        "Plus every deposit to match."
+      ],
+      [
+        "k",
+        "EOBs posted. Deposits verified. Two flagged for you."
+      ]
+    ],
+    "end": "Monday can just\n*be Monday.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "wash"
   }
 }

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "2026-12-25_nobody_posting",
+  "date": "2026-12-25",
+  "pillar": "Photo",
+  "caption": "Nobody at a dental practice should be posting payments today. Happy holidays from Kato.\n\nWe take care of payment posting and reconciliation, so your time off stays yours.\n\n#dentalpractice #practiceowner #dentalofficemanager",
+  "slides": [
+   {
+    "photo": "chair_orange",
+    "stagger": [
+     "Nobody",
+     "should be",
+     "posting payments",
+     "*today.*"
+    ],
+    "step": 50,
+    "fs": 116
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26_paid_less",
+  "date": "2026-12-26",
+  "pillar": "Education carousel",
+  "caption": "Why did the payer pay less than you billed? Five common reasons on a dental EOB: the contractual adjustment, the deductible, coinsurance, the annual maximum and an alternate benefit.\n\nKato posts the payment and the adjustments that come with it.\n\nSend this to whoever handles payment posting at your practice.\n\n#dentalbilling #paymentposting #dentalofficemanager",
+  "slides": [
+   {
+    "headline": "Why the payer\npaid *less than\nyou billed.*",
+    "size": "m",
+    "sub": "Five reasons to look for on the EOB."
+   },
+   {
+    "num": "1",
+    "headline": "*Contractual adjustment.* The part of your in-network fee above the allowed amount.",
+    "size": "s"
+   },
+   {
+    "num": "2",
+    "headline": "*Deductible.* What the patient pays first, before the plan starts paying.",
+    "size": "s"
+   },
+   {
+    "num": "3",
+    "headline": "*Coinsurance.* The patient's percentage of the allowed amount.",
+    "size": "s"
+   },
+   {
+    "num": "4",
+    "headline": "*Annual maximum.* The plan has paid all it will pay for the benefit year.",
+    "size": "s"
+   },
+   {
+    "num": "5",
+    "headline": "*Alternate benefit.* The plan paid for a less costly procedure than the one performed.",
+    "size": "s"
+   },
+   {
+    "theme": "dark",
+    "headline": "Kato posts\nthe payment\n*and the adjustment.*",
+    "size": "m",
+    "sub": "Payment posting and reconciliation for dental practices."
+   }
+  ]
+ }
+]
