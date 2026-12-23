@@ -1034,5 +1034,159 @@
     "end": "Monday can just\n*be Monday.*",
     "sub": "Kato handles payment posting and reconciliation.",
     "theme": "wash"
+  },
+  "ledger_balance": {
+    "kind": "typed",
+    "q": "Why does the ledger still show a balance?",
+    "a": [
+      "The payer may have paid already.",
+      "Until someone posts it, the ledger does not know."
+    ],
+    "end": "Kato keeps it *current.*",
+    "theme": "ink",
+    "size": 108
+  },
+  "sunday_couch": {
+    "kind": "clock",
+    "top": "The Sunday afternoon that\ngoes to last week's EOBs.",
+    "end": "Stay on the *couch.*",
+    "frm": 1020,
+    "to": 840,
+    "theme": "bone",
+    "sub": "We take care of the billing."
+  },
+  "december_list": {
+    "kind": "todo",
+    "title": "Before December ends",
+    "items": [
+      "Post the last ERAs",
+      "Trace the odd deposits",
+      "Clear unapplied payments",
+      "Explain what's left"
+    ],
+    "end": "Turn the page\n*on December.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "wash"
+  },
+  "back_from_break": {
+    "kind": "match",
+    "head": "Back from the break.\n*What came in?*",
+    "pairs": [
+      [
+        "$1,058.00",
+        "$1,058.00",
+        true
+      ],
+      [
+        "$1,690.25",
+        "$1,590.25",
+        false
+      ],
+      [
+        "$376.40",
+        "$376.40",
+        true
+      ]
+    ],
+    "end": "All but one line up.\n*That one is flagged.*",
+    "theme": "page"
+  },
+  "over_the_break": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Did the payments from the break get posted?"
+      ],
+      [
+        "k",
+        "Yes. Every remittance that came in over the break is posted."
+      ],
+      [
+        "u",
+        "Any deposits missing?"
+      ],
+      [
+        "k",
+        "One. A $284.90 remittance has no deposit yet, so I flagged it."
+      ],
+      [
+        "u",
+        "That was easy."
+      ]
+    ],
+    "end": "First day\nback, *done.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "5:06",
+    "stamp": "Today 5:06 PM",
+    "theme": "ink"
+  },
+  "recoupment": {
+    "kind": "define",
+    "term": "Recoupment",
+    "pos": "noun, dental billing",
+    "lines": [
+      "A payer taking back money it already paid.",
+      "Often by holding it out of a *later* payment.",
+      "So the deposit is less than the claims add up to."
+    ],
+    "end": "Kato flags what does not match.",
+    "theme": "dusk",
+    "size": 164
+  },
+  "last_tuesday": {
+    "kind": "bars",
+    "title": "The last Tuesday\n*of the year.*",
+    "segs": [
+      [
+        "Last-minute patients",
+        0.32,
+        0.44
+      ],
+      [
+        "January's schedule",
+        0.2,
+        0.3
+      ],
+      [
+        "Lunch, for once",
+        0.14,
+        0.26
+      ],
+      [
+        "Posting EOBs",
+        0.34,
+        0
+      ]
+    ],
+    "end": "Year-end, *minus the posting.*",
+    "theme": "bone"
+  },
+  "close_december": {
+    "kind": "chat",
+    "title": "Tuesday, 5:05 pm",
+    "msgs": [
+      [
+        "l",
+        "Can we close December this week?"
+      ],
+      [
+        "r",
+        "Not until the payments are posted."
+      ],
+      [
+        "l",
+        "How many are left?"
+      ],
+      [
+        "k",
+        "None. All posted. One deposit came in short, flagged for you."
+      ]
+    ],
+    "end": "December,\n*ready to close.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "page"
   }
 }

@@ -1,0 +1,21 @@
+[
+ {
+  "id": "2026-12-28_back_to_patients",
+  "date": "2026-12-28",
+  "pillar": "Photo",
+  "caption": "Your first Monday back belongs to patients, not to a week of EOBs.\n\nKato handles payment posting and reconciliation for your dental practice.\n\n#dentalpractice #practiceowner #dentalbilling",
+  "slides": [
+   {
+    "photo": "operatory_grey",
+    "stagger": [
+     "Back to",
+     "patients.",
+     "Not back to",
+     "*posting.*"
+    ],
+    "step": 50,
+    "fs": 116
+   }
+  ]
+ }
+]

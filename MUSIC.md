@@ -46,6 +46,14 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-25_allowed_amount | Linger | William Claeson |
 | 2026-12-26_leftovers | Scratching My Head | Rikard From |
 | 2026-12-26_walking_into | sockervadd | bomull |
+| 2026-12-27_ledger_balance | Phases | Cushy |
+| 2026-12-27_sunday_couch | Five Star Day | Will Harrison |
+| 2026-12-27_december_list | Lost in the Mail | Dylan Sitts |
+| 2026-12-28_back_from_break | Galápagos | André Aguado |
+| 2026-12-28_over_the_break | sakura | bomull, Mizlo |
+| 2026-12-29_recoupment | Cadence | Ever So Blue |
+| 2026-12-29_last_tuesday | Good Vibes (Instrumental Version) | East of Heaven |
+| 2026-12-29_close_december | Cruising | Beck and Call |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 
