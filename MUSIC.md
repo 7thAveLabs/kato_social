@@ -54,6 +54,10 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-29_recoupment | Cadence | Ever So Blue |
 | 2026-12-29_last_tuesday | Good Vibes (Instrumental Version) | East of Heaven |
 | 2026-12-29_close_december | Cruising | Beck and Call |
+| 2026-12-30_first_half_hour | I Know What I Must Do | Will Harrison |
+| 2026-12-30_december_visits | Floater | Auxjack |
+| 2026-12-31_years_last | Weightless | dvine |
+| 2026-12-31_new_years_eve | I'll Be There (Instrumental Version) | Eva Hummingbird |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 

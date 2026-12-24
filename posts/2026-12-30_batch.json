@@ -1,0 +1,59 @@
+[
+ {
+  "id": "2026-12-30_january_eobs",
+  "date": "2026-12-30",
+  "pillar": "Education carousel",
+  "caption": "January EOBs look different at a dental practice. On calendar-year plans, deductibles restart and annual maximums reset, while December visits generally still use December's benefits.\n\nKato handles payment posting and reconciliation, so the changes get posted with the payments.\n\nSend this to whoever handles payment posting at your practice.\n\n#dentalbilling #paymentposting #dentalofficemanager",
+  "slides": [
+   {
+    "headline": "What changes on your\n*January EOBs.*",
+    "size": "m",
+    "sub": "Four things to know before you post them."
+   },
+   {
+    "num": "1",
+    "headline": "*Deductibles restart.* On calendar-year plans, the patient may owe theirs again.",
+    "size": "s"
+   },
+   {
+    "num": "2",
+    "headline": "*Annual maximums reset.* A plan that had stopped paying may start paying again.",
+    "size": "s"
+   },
+   {
+    "num": "3",
+    "headline": "*December visits stay in December.* Benefits generally follow the date of service, not the day the claim is paid.",
+    "size": "s"
+   },
+   {
+    "num": "4",
+    "headline": "*Allowed amounts can change.* If a payer updates its fee schedule, the adjustment changes too.",
+    "size": "s"
+   },
+   {
+    "theme": "dark",
+    "headline": "January's EOBs,\n*posted for you.*",
+    "size": "m",
+    "sub": "Kato handles payment posting and reconciliation for dental practices."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31_one_resolution",
+  "date": "2026-12-31",
+  "pillar": "Photo",
+  "caption": "Spending less time on dental billing is one New Year's resolution a practice owner can hand to someone else.\n\nKato handles payment posting and reconciliation for your dental practice.\n\n#practiceowner #dentalpractice #dentalbilling",
+  "slides": [
+   {
+    "photo": "lake_grass",
+    "stagger": [
+     "One resolution",
+     "you can",
+     "*hand off.*"
+    ],
+    "step": 60,
+    "fs": 124
+   }
+  ]
+ }
+]

@@ -1557,9 +1557,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-23_wednesday_list_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-23_wednesday_list_fallback.jpg",
     "caption": "Post the ERAs, find each payer deposit, match them line by line, flag what came in short. That list does not have to be yours before the break.\n\nKato handles payment posting and reconciliation for your dental practice.\n.\n.\n.\n.\n.\n#paymentposting #dentalofficemanager #reconciliation",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "19:22"
+    "post_time": "19:22",
+    "posted_at": "2026-12-23T20:22:00-05:00"
   },
   {
     "date": "2026-12-24",
@@ -1577,9 +1578,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_office_closed_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-24_office_closed_fallback.jpg",
     "caption": "What happens to the EOBs while your dental office is closed for the holidays? Payers keep sending them, and they wait for whoever is back first.\n\nKato handles payment posting and reconciliation for your practice.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #paymentposting",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "08:40"
+    "post_time": "08:40",
+    "posted_at": "2026-12-24T09:40:00-05:00"
   },
   {
     "date": "2026-12-24",
@@ -1911,5 +1913,124 @@
     "status": "queued",
     "media_id": null,
     "post_time": "18:36"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2026-12-30_january_eobs",
+    "pillar": "Education carousel",
+    "type": "carousel",
+    "images": [
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_january_eobs_1.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_january_eobs_2.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_january_eobs_3.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_january_eobs_4.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_january_eobs_5.jpg",
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_january_eobs_6.jpg"
+    ],
+    "caption": "January EOBs look different at a dental practice. On calendar-year plans, deductibles restart and annual maximums reset, while December visits generally still use December's benefits.\n\nKato handles payment posting and reconciliation, so the changes get posted with the payments.\n\nSend this to whoever handles payment posting at your practice.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "08:17"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-30_first_half_hour",
+    "pillar": "Reel: clock",
+    "type": "video",
+    "animation": "first_half_hour",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-30_first_half_hour.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-30_first_half_hour_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_first_half_hour_fallback.jpg",
+    "caption": "The half hour before the first patient often goes to yesterday's ERAs. It could go to coffee.\n\nKato handles payment posting for your dental practice.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalpractice",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "11:13"
+  },
+  {
+    "date": "2026-12-30",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-30_december_visits",
+    "pillar": "Reel: typed question",
+    "type": "video",
+    "animation": "december_visits",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-30_december_visits.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-30_december_visits_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-30_december_visits_fallback.jpg",
+    "caption": "Who posts December's payments in January? Claims sent this week get paid after the new year, right when a dental practice is getting busy again.\n\nKato handles payment posting and reconciliation, so they do not pile up.\n.\n.\n.\n.\n.\n#paymentposting #dentalbilling #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "17:55"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2026-12-31_one_resolution",
+    "pillar": "Photo",
+    "type": "image",
+    "images": [
+      "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-31_one_resolution.jpg"
+    ],
+    "caption": "Spending less time on dental billing is one New Year's resolution a practice owner can hand to someone else.\n\nKato handles payment posting and reconciliation for your dental practice.\n.\n.\n.\n.\n.\n#practiceowner #dentalpractice #dentalbilling",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "07:36"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-31_years_last",
+    "pillar": "Reel: match",
+    "type": "video",
+    "animation": "years_last",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-31_years_last.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-31_years_last_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-31_years_last_fallback.jpg",
+    "caption": "The year's last payer deposits are in. Any surprises? Kato checks each one against its remittance and flags the one that came in short.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#reconciliation #dentalbilling #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "11:44"
+  },
+  {
+    "date": "2026-12-31",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2026-12-31_new_years_eve",
+    "pillar": "Reel: text thread",
+    "type": "video",
+    "animation": "new_years_eve",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-31_new_years_eve.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-31_new_years_eve_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-31_new_years_eve_fallback.jpg",
+    "caption": "\"Is anything from December still unposted?\" One text to Kato on New Year's Eve, then on to the party.\n\nKato handles payment posting and reconciliation for your dental practice.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #paymentposting #dentalpractice",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "19:19"
   }
 ]

@@ -1188,5 +1188,85 @@
     "end": "December,\n*ready to close.*",
     "sub": "Kato handles payment posting and reconciliation.",
     "theme": "page"
+  },
+  "first_half_hour": {
+    "kind": "clock",
+    "top": "The half hour before patients\nthat goes to yesterday's ERAs.",
+    "end": "Start with *coffee.*",
+    "frm": 480,
+    "to": 450,
+    "theme": "wash",
+    "sub": "We take care of the billing."
+  },
+  "december_visits": {
+    "kind": "typed",
+    "q": "Who posts December's payments in January?",
+    "a": [
+      "Today's claims get paid next year.",
+      "The EOBs land on a busy morning."
+    ],
+    "end": "Kato *posts them.*",
+    "theme": "page",
+    "size": 100
+  },
+  "years_last": {
+    "kind": "match",
+    "head": "The year's last deposits.\n*Any surprises?*",
+    "pairs": [
+      [
+        "$1,247.60",
+        "$1,247.60",
+        true
+      ],
+      [
+        "$592.00",
+        "$592.00",
+        true
+      ],
+      [
+        "$1,835.15",
+        "$1,735.15",
+        false
+      ],
+      [
+        "$310.45",
+        "$310.45",
+        true
+      ]
+    ],
+    "end": "One surprise,\n*already flagged.*",
+    "theme": "bone"
+  },
+  "new_years_eve": {
+    "kind": "phone",
+    "contact": "Kato",
+    "avatar": "k.",
+    "msgs": [
+      [
+        "u",
+        "Is anything from December still unposted?"
+      ],
+      [
+        "k",
+        "No. Every December remittance received so far is posted."
+      ],
+      [
+        "u",
+        "Do the deposits agree?"
+      ],
+      [
+        "k",
+        "All but one. It came in $92.15 under its remittance, so I flagged it."
+      ],
+      [
+        "u",
+        "Happy New Year, Kato."
+      ]
+    ],
+    "end": "See you\n*next year.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "clock_time": "6:14",
+    "stamp": "Today 6:14 PM",
+    "theme": "ink"
   }
 }
