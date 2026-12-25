@@ -1268,5 +1268,43 @@
     "clock_time": "6:14",
     "stamp": "Today 6:14 PM",
     "theme": "ink"
+  },
+  "off_your_desk": {
+    "words": [
+      "New year.",
+      "Same EOBs.",
+      "Off your",
+      "<em>desk.</em>"
+    ],
+    "theme": "bone",
+    "sub": "Kato handles payment posting.",
+    "step": 60,
+    "size": 150
+  },
+  "give_up_list": {
+    "kind": "todo",
+    "title": "Giving up this year",
+    "items": [
+      "Posting EOBs over lunch",
+      "Hunting for one deposit",
+      "Keying in ERAs by hand",
+      "Month-end late nights"
+    ],
+    "end": "Give it up\n*for good.*",
+    "sub": "Kato handles payment posting and reconciliation.",
+    "theme": "wash"
+  },
+  "benefit_year": {
+    "kind": "define",
+    "term": "Benefit year",
+    "pos": "noun, dental billing",
+    "lines": [
+      "The 12 months a plan uses to count benefits.",
+      "Often January to December, but *not always.*",
+      "When it restarts, so do deductibles and annual maximums."
+    ],
+    "end": "Kato posts what the payer paid.",
+    "theme": "dusk",
+    "size": 164
   }
 }

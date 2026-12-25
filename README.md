@@ -10,6 +10,7 @@ Post images, videos, captions, and the generators for Kato's Instagram (@katobil
 - `videos/`: 1080x1920 MP4s and their cover images.
 - `render.py`: `python3 render.py posts/<batch>.json images/`
 - `anim.py` + `kinds.py` + `anims.json`: `python3 anim.py <name[,name]|all> <outdir> [preview]` (needs Playwright, Chrome, ffmpeg, numpy). `kinds.py` holds the Reel formats.
+- Fonts: headlines use Lora. If `fc-match Lora` does not answer Lora, register it before rendering (on Claude's machines: `mkdir -p ~/.fonts && ln -sf /mnt/skills/examples/canvas-design/canvas-fonts/Lora-*.ttf ~/.fonts/ && fc-cache -f`), otherwise text falls back to a generic serif.
 - `GUARDRAILS.md`: rules every post must pass.
 
 Posts are scheduled in Metricool (brand "Kato") and publish on their own. A daily scheduled task checks that they went out, schedules anything missing, and writes new posts so the next 7 days are always full.

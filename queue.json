@@ -1598,9 +1598,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_closing_early_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-24_closing_early_fallback.jpg",
     "caption": "Closing early today? Someone still has to check that every payer deposit agrees with its remittance.\n\nKato checks each one and flags what has not arrived.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#dentalofficemanager #reconciliation #dentalbilling",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "12:07"
+    "post_time": "12:07",
+    "posted_at": "2026-12-24T13:07:00-05:00"
   },
   {
     "date": "2026-12-24",
@@ -1617,9 +1618,10 @@
     "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2026-12-24_before_we_close_cover.jpg",
     "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-24_before_we_close_fallback.jpg",
     "caption": "\"Anything left to post before the break?\" One text to Kato, and you can lock up.\n\nKato handles payment posting and reconciliation for your dental practice.\n\nExample shown with sample data.\n.\n.\n.\n.\n.\n#practiceowner #paymentposting #dentalpractice",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "19:30"
+    "post_time": "19:30",
+    "posted_at": "2026-12-24T20:30:00-05:00"
   },
   {
     "date": "2026-12-25",
@@ -1636,9 +1638,10 @@
       "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2026-12-25_nobody_posting.jpg"
     ],
     "caption": "Nobody at a dental practice should be posting payments today. Happy holidays from Kato.\n\nWe take care of payment posting and reconciliation, so your time off stays yours.\n.\n.\n.\n.\n.\n#dentalpractice #practiceowner #dentalofficemanager",
-    "status": "queued",
+    "status": "posted",
     "media_id": null,
-    "post_time": "08:51"
+    "post_time": "08:51",
+    "posted_at": "2026-12-25T09:51:00-05:00"
   },
   {
     "date": "2026-12-25",
@@ -2032,5 +2035,63 @@
     "status": "queued",
     "media_id": null,
     "post_time": "19:19"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 1,
+    "networks": [
+      "instagram",
+      "facebook",
+      "linkedin"
+    ],
+    "id": "2027-01-01_off_your_desk",
+    "pillar": "Video",
+    "type": "video",
+    "animation": "off_your_desk",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2027-01-01_off_your_desk.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2027-01-01_off_your_desk_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2027-01-01_off_your_desk_fallback.jpg",
+    "caption": "EOBs don't stop for the new year, but they can stop landing on your desk.\n\nKato handles payment posting and reconciliation for your dental practice.\n.\n.\n.\n.\n.\n#dentalbilling #dentalofficemanager #practiceowner",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "08:38"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 2,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2027-01-01_give_up_list",
+    "pillar": "Reel: to-do list",
+    "type": "video",
+    "animation": "give_up_list",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2027-01-01_give_up_list.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2027-01-01_give_up_list_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2027-01-01_give_up_list_fallback.jpg",
+    "caption": "Worth giving up this year at a dental practice: posting EOBs over lunch, hunting for one deposit and keying in ERAs by hand.\n\nKato handles payment posting and reconciliation, so your team can let them go.\n.\n.\n.\n.\n.\n#dentalofficemanager #paymentposting #dentalpractice",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "11:57"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 3,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "id": "2027-01-01_benefit_year",
+    "pillar": "Reel: definition",
+    "type": "video",
+    "animation": "benefit_year",
+    "video": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2027-01-01_benefit_year.mp4",
+    "cover": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/videos/2027-01-01_benefit_year_cover.jpg",
+    "fallback_image": "https://raw.githubusercontent.com/7thAveLabs/kato_social/main/images/2027-01-01_benefit_year_fallback.jpg",
+    "caption": "Benefit year, defined: the 12 months a dental plan uses to count deductibles and annual maximums. Many restart on January 1, but not all of them.\n\nKato handles payment posting for your dental practice, so each EOB gets posted as the payer paid it.\n.\n.\n.\n.\n.\n#dentalbilling #paymentposting #dentalofficemanager",
+    "status": "queued",
+    "media_id": null,
+    "post_time": "18:33"
   }
 ]

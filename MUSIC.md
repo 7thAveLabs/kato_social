@@ -58,6 +58,9 @@ Only the finished videos live in this repo. Never commit a downloaded track or s
 | 2026-12-30_december_visits | Floater | Auxjack |
 | 2026-12-31_years_last | Weightless | dvine |
 | 2026-12-31_new_years_eve | I'll Be There (Instrumental Version) | Eva Hummingbird |
+| 2027-01-01_off_your_desk | Misty Blue (Instrumental Version) | Velvet Moon |
+| 2027-01-01_give_up_list | Underwater Levels | baegel |
+| 2027-01-01_benefit_year | Vänskap | William Claeson |
 
 Message sounds on the thread Reels: Epidemic Sound "User Interface, Alert, Notification, Message, Text 05" (sent, sound effect id d574019e-3f55-4784-b092-36ebb3fb4221) and "Text 02" (received, id 7bb0265e-6b48-4e13-a3be-83170b4255d1).
 
